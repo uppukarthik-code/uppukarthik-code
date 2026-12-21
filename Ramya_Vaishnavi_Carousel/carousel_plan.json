@@ -12,7 +12,8 @@
    4243,
    5304
   ],
-  "source_px_per_output_px": 3.93
+  "source_px_per_output_px": 3.93,
+  "waist": "left person: 10% of half-width at y=0.77H, x=0.38W; right side x0.00 left side x1.00 (gap to other person R=0px L=5304px, need 586px; straight-line R=0.000 L=0.022); max 89px; right person: 10% of half-width at y=0.77H, x=0.70W; right side x1.00 left side x0.00 (gap to other person R=5304px L=0px, need 547px; straight-line R=0.011 L=0.000); max 83px"
  },
  {
   "slide": 2,
@@ -27,7 +28,8 @@
    4242,
    5302
   ],
-  "source_px_per_output_px": 3.93
+  "source_px_per_output_px": 3.93,
+  "waist": "left person: 10% of half-width at y=0.78H, x=0.43W; right side x0.00 left side x0.25 (gap to other person R=0px L=7952px, need 708px; straight-line R=0.000 L=0.061); max 27px; right person: 10% of half-width at y=0.78H, x=0.66W; right side x1.00 left side x0.00 (gap to other person R=7952px L=0px, need 652px; straight-line R=0.015 L=0.000); max 99px"
  },
  {
   "slide": 3,
@@ -42,7 +44,8 @@
    4774,
    5968
   ],
-  "source_px_per_output_px": 4.42
+  "source_px_per_output_px": 4.42,
+  "waist": "left person: 10% of half-width at y=0.69H, x=0.28W; right side x0.00 left side x1.00 (gap to other person R=13px L=5304px, need 588px; straight-line R=0.000 L=0.022); max 89px; right person: 10% of half-width at y=0.69H, x=0.63W; right side x1.00 left side x0.00 (gap to other person R=5304px L=15px, need 653px; straight-line R=0.021 L=0.000); max 99px"
  },
  {
   "slide": 4,
@@ -57,6 +60,7 @@
    4242,
    5302
   ],
-  "source_px_per_output_px": 3.93
+  "source_px_per_output_px": 3.93,
+  "waist": "left person: 10% of half-width at y=0.76H, x=0.42W; right side x0.00 left side x0.25 (gap to other person R=0px L=7952px, need 660px; straight-line R=0.000 L=0.064); max 25px; right person: 10% of half-width at y=0.74H, x=0.66W; right side x1.00 left side x0.00 (gap to other person R=7952px L=0px, need 652px; straight-line R=0.016 L=0.000); max 99px"
  }
 ]
