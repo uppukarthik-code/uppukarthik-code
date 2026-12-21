@@ -8,13 +8,13 @@ Pink, curls and the quiet streets of White Town. 🌸
 
 ## 2. Artistic and nostalgic
 Some streets feel like an old photograph you're allowed to walk into.
-Ochre walls, carved doors, frangipani in the hair and the noon light softening everything it touched.
+Ochre walls, carved doors, a pink blossom in her hair and the noon light softening everything it touched.
 Vaishnavi in Pondicherry's French Colony.
 
 ## 3. Personal and storytelling
 One afternoon in White Town with Vaishnavi.
-We started at a little café counter under fairy lights, wandered past the mural walls and the old lamp posts, stopped at door no. 16, and ended up in a garden where she tucked a flower into her curls.
-No plan, just the colony, the light and a camera. These are a few of the frames I keep coming back to. ✨
+We started at a little café counter under fairy lights, wandered past the mural walls and the old lamp posts, stopped at door no. 16, and ended up in a garden, a flower in her curls.
+Just the colony, the light and a camera. These are a few of the frames I keep coming back to. ✨
 
 ## Hashtags (18)
 #Pondicherry #Puducherry #WhiteTown #FrenchColony #PondicherryDiaries #FrenchQuarter #IncredibleIndia #TravelPortrait #PortraitPhotography #PortraitMood #EditorialPortrait #LifestylePhotography #StreetPortrait #NaturalLightPortrait #CanonR8 #50mm #CurlyHair #TieDyeDress

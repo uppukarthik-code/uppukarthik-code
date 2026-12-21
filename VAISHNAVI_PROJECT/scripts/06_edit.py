@@ -11,6 +11,7 @@ SEL = json.load(open(os.path.join(P, 'ANALYSIS', 'selects.json')))
 # per-image creative overrides: ev (stops, added to metered), temp (+warm / -cool), tint (+magenta/-green),
 # contrast, shadows, highlights, straighten (deg, + = counter-clockwise), note
 DEFAULT_TUMMY = float(os.environ.get('TUMMY', 0.10))
+RAWDIR = os.environ.get('RAWDIR')
 PARAMS = json.load(open(os.path.join(P, 'ANALYSIS', 'edit_params.json')))
 def srgb2lin(x): return np.where(x <= 0.04045, x / 12.92, ((x + 0.055) / 1.055) ** 2.4)
 def lin2srgb(x): x = np.clip(x, 0, None); return np.where(x <= 0.0031308, x * 12.92, 1.055 * np.power(x, 1 / 2.4) - 0.055)
@@ -26,7 +27,7 @@ def waist_warp(a, strength):
     Pulls the subject's silhouette inward around the belly line only: Gaussian falloff vertically, linear compression
     inside the body and gentle stretch of a narrow background band outside the edge. Face, arms above the waist,
     legs/hem and overall height are untouched. Skipped when hips are not detected."""
-    H, W = a.shape[:2]; sc = 1600 / max(H, W); small = cv2.resize((a * 255).astype(np.uint8), (int(W * sc), int(H * sc)), interpolation=cv2.INTER_AREA)
+    H, W = a.shape[:2]; sc = 1600 / max(H, W); small = cv2.resize((np.clip(a, 0, 1) * 255).astype(np.uint8), (int(W * sc), int(H * sc)), interpolation=cv2.INTER_AREA)
     m = models(); k = m['pose'].predict(small[:, :, ::-1], imgsz=960, verbose=False, conf=0.3)[0]
     if k.keypoints is None or not len(k.boxes): return a, 'skipped: no person'
     i = int(np.argmax((k.boxes.xywh[:, 2] * k.boxes.xywh[:, 3]).cpu().numpy())); kp = k.keypoints.data[i].cpu().numpy() / [sc, sc, 1]
@@ -60,7 +61,7 @@ def waist_warp(a, strength):
     dxn = bulge[1] - bulge[-1]
     # straight-line detector: signed horizontal gradient averaged DOWN each column over the warp band.
     # Door frames / poles / railings stay coherent across rows (large |mean|); foliage and bokeh average out.
-    gray = cv2.cvtColor((a * 255).astype(np.uint8), cv2.COLOR_RGB2GRAY).astype(np.float32) / 255
+    gray = cv2.cvtColor((np.clip(a, 0, 1) * 255).astype(np.uint8), cv2.COLOR_RGB2GRAY).astype(np.float32) / 255
     gxs = cv2.Sobel(gray, cv2.CV_32F, 1, 0, ksize=3); y0, y1 = int(max(by - 1.5 * sig, 0)), int(min(by + 1.5 * sig, H))
     bg = (mask[y0:y1] == 0); colmean = np.abs((gxs[y0:y1] * bg).sum(0) / np.maximum(bg.sum(0), 1)); colmean[bg.sum(0) < 0.6 * (y1 - y0)] = 0
     energy = {}
@@ -85,7 +86,21 @@ def edit(f, prm):
     src = Image.open(os.path.join(SR, f)); exif = src.getexif()
     im = src.convert('RGB')
     if rot[f]: im = im.rotate(rot[f], expand=True)
-    a = np.asarray(im).astype(np.float32) / 255.0; H, W = a.shape[:2]; log = {}
+    a = np.asarray(im).astype(np.float32) / 255.0; H, W = a.shape[:2]; log = {'source': 'camera JPEG'}
+    raw = os.path.join(RAWDIR, f.replace('.JPG', '.CR3')) if RAWDIR else None
+    if raw and os.path.exists(raw):
+        # RAW path: LibRaw demosaic, camera WB, linear 16-bit, highlight blend; brightness matched to the camera JPEG
+        # (median luminance) so per-image settings carry over - but highlights keep their headroom (no clipped dress).
+        import rawpy
+        with rawpy.imread(raw) as rp:
+            r = rp.postprocess(use_camera_wb=True, no_auto_bright=True, output_bps=16, gamma=(1, 1), highlight_mode=2,
+                               output_color=rawpy.ColorSpace.sRGB, user_flip=0).astype(np.float32) / 65535
+        if rot[f]: r = np.ascontiguousarray(np.rot90(r, k=rot[f] // 90))
+        if r.shape[:2] != a.shape[:2]: r = cv2.resize(r, (W, H), interpolation=cv2.INTER_AREA)
+        wY = np.array([0.2126, 0.7152, 0.0722], np.float32)
+        gain = float(np.median(srgb2lin(a) @ wY) / max(np.median(r @ wY), 1e-6))
+        a = lin2srgb(r * gain).astype(np.float32); log['source'] = f'CR3 RAW (rawpy, camera WB, linear, highlight blend, gain {gain:.2f} to match JPEG median)'
+    a01 = lambda x: np.clip(x, 0, 1)
     if prm.get('straighten'):
         M = cv2.getRotationMatrix2D((W / 2, H / 2), prm['straighten'], 1.0)
         c, s = abs(np.cos(np.radians(prm['straighten']))), abs(np.sin(np.radians(prm['straighten'])))
@@ -97,7 +112,7 @@ def edit(f, prm):
     else: log['reshape'] = 'none'
     lin = srgb2lin(a)
     # --- white balance: near-neutral bright pixels (excluding saturated dress/foliage) -> grey, partial correction + warm target
-    hsv = cv2.cvtColor(a, cv2.COLOR_RGB2HSV); Y = lin @ np.array([0.2126, 0.7152, 0.0722], np.float32)
+    hsv = cv2.cvtColor(np.clip(a, 0, 1), cv2.COLOR_RGB2HSV); Y = lin @ np.array([0.2126, 0.7152, 0.0722], np.float32)
     neu = (hsv[..., 1] < 0.18) & (Y > 0.12) & (Y < 0.85)
     if neu.mean() > 0.01:
         m = lin[neu].mean(0); g = m.mean() / m; g = 1 + 0.6 * (g - 1)  # correct 60% of the measured cast
@@ -167,13 +182,13 @@ def edit(f, prm):
     out = np.clip(out + (n * 0.011 * wgt)[..., None], 0, 1)
     res = Image.fromarray((out * 255 + 0.5).astype(np.uint8))
     exif[274] = 1
-    dst = os.path.join(P, 'EDITED_PHOTOS', f.replace('.JPG', '_edit.jpg'))
+    dst = os.path.join(P, 'EDITED_PHOTOS', os.environ.get('OUTSUB', ''), f.replace('.JPG', '_edit.jpg')); os.makedirs(os.path.dirname(dst), exist_ok=True)
     res.save(dst, quality=95, subsampling=0, exif=exif.tobytes(), icc_profile=ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB')).tobytes())
     log.update(grain=0.011, sharpen='face/hair 0.93x r1.4, rest 0.33x', chroma_nr='gauss 1.2', pink_desat=prm.get('pink_desat', 0.10),
                note=prm.get('note', ''), size=f'{W}x{H}')
     return dst, log
 rows = []
-BD = os.path.join(P, 'REPORTS', 'editing_breakdown.csv')
+BD = os.path.join(P, 'REPORTS', 'editing_breakdown.csv' if not os.environ.get('OUTSUB') else 'editing_breakdown_natural.csv')
 old = {r['source']: r for r in csv.DictReader(open(BD))} if os.path.exists(BD) else {}
 for f in SEL:
     if ONLY and f not in ONLY: continue

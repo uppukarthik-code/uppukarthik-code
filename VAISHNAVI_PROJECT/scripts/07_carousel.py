@@ -6,7 +6,7 @@ P = sys.argv[1]
 ORDER = [  # (source, role, crop spec)
  ('IMG_3977.JPG', 'Hero portrait - flower, hand at ear, garden', {'mode': 'portrait', 'zoom': 0.62, 'face_y': 0.34}),
  ('IMG_4029.JPG', 'Full length in the garden, grasses in foreground', {'mode': 'full'}),
- ('IMG_3969.JPG', 'Close-up - smelling the frangipani', {'mode': 'portrait', 'zoom': 0.72, 'face_y': 0.40}),
+ ('IMG_3969.JPG', 'Close-up - smelling the flowers', {'mode': 'portrait', 'zoom': 0.72, 'face_y': 0.40}),
  ('IMG_3768.JPG', 'Candid cafe moment - glasses, fairy lights (cropped clear of the man behind)', {'mode': 'manual', 'box': [290 / 800, 330 / 1200, 360 / 800]}),
  ('IMG_3871.JPG', 'Detail - rings and bead bracelets on the lamp post', {'mode': 'portrait', 'zoom': 1.0, 'face_y': 0.40}),
  ('IMG_3889.JPG', 'Environmental - carved door no. 16', {'mode': 'full', 'foot_bias': 0.6}),

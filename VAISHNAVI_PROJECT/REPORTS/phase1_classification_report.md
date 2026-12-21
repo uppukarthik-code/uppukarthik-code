@@ -31,7 +31,7 @@ Source: Google Drive `french colony/jpeg` (shared link), downloaded read-only an
 
 ## Findings that differ from the brief
 - Vaishnavi's scenes are wider than A/B: mural wall (3783–3794), arcade street with lanterns (3795–3831), lamp post + white railings (3871–3888),
-  frangipani tree + yellow wall (3889–3917), carved door no. 16 (3919–3928), Saraf House street (3932–3946), flower close-ups (3967–3978),
+  flowering tree + yellow wall (3889–3917), carved door no. 16 (3919–3928), Saraf House street (3932–3946), flower close-ups (3967–3978),
   garden/palms (4015–4044), red-and-white staircase (4065–4074).
 - The two women alternate frames **within the same locations**, so outfit, not shooting order, decides each frame.
 - **Café scene: only IMG_3768 exists**, and a man is clearly visible at the left — a usable crop must exclude him.

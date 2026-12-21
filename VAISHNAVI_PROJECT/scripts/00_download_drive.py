@@ -2,8 +2,9 @@
 Writes to SOURCE_ROOT; skips files already present with the right size; verifies md5."""
 import json, os, sys, hashlib, urllib.request, urllib.parse, concurrent.futures as cf
 TOK = json.load(open(sys.argv[1]))['access_token']
-FOLDER = '1DG0QZMWyQ_Ol2ZhPy7n2X6hRmcB-2_WR'
-DEST = sys.argv[2]
+FOLDER = sys.argv[3] if len(sys.argv) > 3 else '1DG0QZMWyQ_Ol2ZhPy7n2X6hRmcB-2_WR'  # jpeg/ by default; raw/ = 1QDRkDwNsn7Jk8naKEF39y6Lx3y_Y6eWj
+ONLY = set(sys.argv[4].split(',')) if len(sys.argv) > 4 else None
+DEST = sys.argv[2]; os.makedirs(DEST, exist_ok=True)
 H = {'Authorization': 'Bearer ' + TOK}
 def get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=120)
@@ -16,7 +17,8 @@ while True:
     r = json.load(get('https://www.googleapis.com/drive/v3/files?' + urllib.parse.urlencode(q)))
     files += r['files']; tok = r.get('nextPageToken')
     if not tok: break
-json.dump(files, open(os.path.join(DEST, '..', 'drive_listing.json'), 'w'), indent=1)
+json.dump(files, open(os.path.join(DEST, '..', f'drive_listing_{os.path.basename(DEST)}.json'), 'w'), indent=1)
+if ONLY: files = [f for f in files if f['name'] in ONLY]
 print('listed', len(files), 'files,', sum(int(f.get('size', 0)) for f in files) / 1e9, 'GB', flush=True)
 def dl(f):
     out = os.path.join(DEST, f['name'])

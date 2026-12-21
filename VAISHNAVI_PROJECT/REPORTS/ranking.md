@@ -6,7 +6,7 @@ Ranking combines the technical metrics (REPORTS/quality_metrics.csv: face sharpn
 |---|---|---|---|
 | Hero portrait | IMG_3977.JPG | 0.949 | Sharpest eyes in the garden set, flower in hair, warm sideways glance and smile; clean bokeh of palms and the colony behind. |
 | Best close-up (climax) | IMG_3975.JPG | 1.0 | Same gesture as the hero with eyes lowered - intimate, ideal for the slow push at the Reel climax. |
-| Best close-up (flower) | IMG_3969.JPG | 1.0 | Smelling the frangipani: eyes closed, soft background, the most "nostalgic" frame of the shoot. |
+| Best close-up (flower) | IMG_3969.JPG | 1.0 | smelling the flowers: eyes closed, soft background, the most "nostalgic" frame of the shoot. |
 | Best full length | IMG_4029.JPG | 0.449 | Whole dress and sandals, hand in curls, grasses framing the foreground - the editorial garden image. |
 | Best full length (street) | IMG_3882.JPG | 1.0 | Lamp post and white railings, dress hem in motion, open smile. |
 | Best candid | IMG_3790.JPG | 0.958 | Genuine laugh against the mural, hand in hair. |
