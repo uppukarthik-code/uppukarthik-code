@@ -1,0 +1,251 @@
+{
+ "name": "french_town",
+ "project": "VAISHNAVI_WHITE_TOWN_PROJECT",
+ "output": "02_Vaishnavi_Pink_Bougainvillea_French_Town_4K.mp4",
+ "size": [
+  2160,
+  3840
+ ],
+ "encode": {
+  "codec": "hevc",
+  "preset": "medium",
+  "bitrate": "45M",
+  "maxrate": "60M",
+  "bufsize": "120M",
+  "audio_bitrate": "320k"
+ },
+ "bpm_grid": 72,
+ "seed": 61,
+ "grade": {
+  "exposure": 0.15,
+  "contrast": -8,
+  "highlights": -20,
+  "shadows": 20,
+  "temperature": 2,
+  "tint": 4,
+  "saturation": -6,
+  "vibrance": 8,
+  "fade": 8,
+  "protect": [
+   {
+    "hue": 335,
+    "width": 30,
+    "min": 1.04
+   }
+  ],
+  "mute": [
+   {
+    "hue": 100,
+    "width": 50,
+    "factor": 0.78
+   },
+   {
+    "hue": 40,
+    "width": 10,
+    "factor": 0.93
+   }
+  ],
+  "split": {
+   "shadows": [
+    -0.004,
+    0.006,
+    0.008
+   ],
+   "highlights": [
+    0.012,
+    0.004,
+    0.006
+   ]
+  }
+ },
+ "bloom": {
+  "threshold": 0.7,
+  "strength": 0.22,
+  "radius": 12
+ },
+ "vignette": -4,
+ "grain": {
+  "sigma": 2.4,
+  "size": 1.5
+ },
+ "film": {},
+ "end": {
+  "hold_s": 0.8,
+  "fade_s": 1.0,
+  "fade_to": 0.25,
+  "fade_colour": [
+   246,
+   238,
+   232
+  ]
+ },
+ "shots": [
+  {
+   "source": "DSC07962.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.0,
+     0.05,
+     0.8
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.93
+    ]
+   },
+   "transition": "open",
+   "purpose": "Hook - pink frangipani at her face"
+  },
+  {
+   "source": "DSC08160.jpg",
+   "beats": 3,
+   "speed": 0.85,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "match cut",
+   "purpose": "Match cut, pink flowers -> the pink dress swinging under the bougainvillea (0.85x)"
+  },
+  {
+   "source": "DSC07926.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.92,
+     1.0
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Walking down the tree-lined street"
+  },
+  {
+   "source": "DSC08138.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.97,
+     0.97
+    ],
+    "dx": [
+     -0.02,
+     0.02
+    ]
+   },
+   "transition": "dissolve 0.50s",
+   "purpose": "Soft dissolve, street -> garden wall: hand in her curls"
+  },
+  {
+   "source": "DSC08038.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.0,
+     0.1,
+     0.75
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.95
+    ],
+    "dx": [
+     0.02,
+     -0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Detail - bracelets and rings on the railing"
+  },
+  {
+   "source": "DSC08048.jpg",
+   "beats": 3,
+   "speed": 0.8,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Down the steps, dress in motion (0.8x)"
+  },
+  {
+   "source": "DSC07989.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.97,
+     0.97
+    ],
+    "dy": [
+     -0.02,
+     0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Hand on her head at the white wall"
+  },
+  {
+   "source": "DSC07970.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.8,
+    "face_y": 0.38
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.9
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Flower in her hair, warmest smile - the high point"
+  },
+  {
+   "source": "DSC08126.jpg",
+   "beats": 4,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.92,
+     0.98
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Ending - walking past the bougainvillea; hold, then fade to cream"
+  }
+ ]
+}

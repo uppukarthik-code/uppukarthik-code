@@ -73,7 +73,7 @@ else:
     VC = ['-c:v', 'libx264', '-preset', 'slow', '-tune', 'grain', '-b:v', '16M', '-maxrate', '20M', '-bufsize', '32M', '-profile:v', 'high']
 cmd = (['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb48le' if HI else 'rgb24', '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-',
         '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=48000', '-shortest'] + V709 + VC + ['-r', str(FPS)] + TAGS +
-       ['-c:a', 'aac', '-b:a', E.get('audio_bitrate', '128k'), '-ar', '48000', '-movflags', '+faststart', '-t', f'{NF / FPS:.3f}', out])
+       ['-c:a', 'aac', '-b:a', E.get('audio_bitrate', '128k'), '-ar', '48000', '-movflags', '+faststart', '-frames:v', str(NF), '-t', f'{np.ceil(NF / FPS * 1000) / 1000:.3f}', out])  # exact frame count (a rounded-down -t dropped the last frame)
 ff = subprocess.Popen(cmd, stdin=subprocess.PIPE); FL = C.get('film', {}); flick = 0.0
 gs = max(1, int(round(C['grain']['size'] * U))); gsig = C['grain']['sigma']
 for n in range(NF):

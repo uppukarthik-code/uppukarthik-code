@@ -28,3 +28,5 @@ python3 scripts/render_reel.py scripts/beach_config.json
 python3 scripts/render_reel.py scripts/white_town_config.json
 python3 scripts/qc.py
 ```
+
+**Note:** the two 4K masters (125–136 MB each) are over GitHub's 100 MB file limit, so they are git-ignored and delivered directly rather than committed.
