@@ -12,6 +12,9 @@ SEL = json.load(open(os.path.join(P, 'ANALYSIS', 'selects.json')))
 # contrast, shadows, highlights, straighten (deg, + = counter-clockwise), note
 DEFAULT_TUMMY = float(os.environ.get('TUMMY', 0.10))
 RAWDIR = os.environ.get('RAWDIR')
+# base rendering for RAW (replaces the camera picture style the JPEG had): more contrast/saturation, a touch less exposure;
+# pink gets a small boost instead of a cut because RAW keeps its highlight detail.
+RAW_BASE = dict(ev=-0.20, contrast=0.12, sat=1.12, pink=-0.16)
 PARAMS = json.load(open(os.path.join(P, 'ANALYSIS', 'edit_params.json')))
 def srgb2lin(x): return np.where(x <= 0.04045, x / 12.92, ((x + 0.055) / 1.055) ** 2.4)
 def lin2srgb(x): x = np.clip(x, 0, None); return np.where(x <= 0.0031308, x * 12.92, 1.055 * np.power(x, 1 / 2.4) - 0.055)
@@ -86,7 +89,7 @@ def edit(f, prm):
     src = Image.open(os.path.join(SR, f)); exif = src.getexif()
     im = src.convert('RGB')
     if rot[f]: im = im.rotate(rot[f], expand=True)
-    a = np.asarray(im).astype(np.float32) / 255.0; H, W = a.shape[:2]; log = {'source': 'camera JPEG'}
+    a = np.asarray(im).astype(np.float32) / 255.0; H, W = a.shape[:2]; log = {'decoded_from': 'camera JPEG'}
     raw = os.path.join(RAWDIR, f.replace('.JPG', '.CR3')) if RAWDIR else None
     if raw and os.path.exists(raw):
         # RAW path: LibRaw demosaic, camera WB, linear 16-bit, highlight blend; brightness matched to the camera JPEG
@@ -99,7 +102,7 @@ def edit(f, prm):
         if r.shape[:2] != a.shape[:2]: r = cv2.resize(r, (W, H), interpolation=cv2.INTER_AREA)
         wY = np.array([0.2126, 0.7152, 0.0722], np.float32)
         gain = float(np.median(srgb2lin(a) @ wY) / max(np.median(r @ wY), 1e-6))
-        a = lin2srgb(r * gain).astype(np.float32); log['source'] = f'CR3 RAW (rawpy, camera WB, linear, highlight blend, gain {gain:.2f} to match JPEG median)'
+        a = lin2srgb(r * gain).astype(np.float32); prm = {**prm, '_raw': True}; log['decoded_from'] = f'CR3 RAW (rawpy, camera WB, linear, highlight blend, gain {gain:.2f} to match JPEG median)'
     a01 = lambda x: np.clip(x, 0, 1)
     if prm.get('straighten'):
         M = cv2.getRotationMatrix2D((W / 2, H / 2), prm['straighten'], 1.0)
@@ -131,7 +134,7 @@ def edit(f, prm):
         target = 0.20
     else:
         cur = float(np.median(Y)); target = 0.18
-    ev = float(np.clip(np.log2(target / max(cur, 1e-4)) * 0.5, -0.5, 0.45)) + prm.get('ev', 0.0)
+    ev = float(np.clip(np.log2(target / max(cur, 1e-4)) * 0.5, -0.5, 0.45)) + prm.get('ev', 0.0) + (RAW_BASE['ev'] if prm.get('_raw') else 0)
     lin *= 2 ** ev; log['exposure_ev'] = round(ev, 2)
     # --- highlight recovery (soft shoulder in linear light, per-channel ratio preserving)
     hl = prm.get('highlights', 0.6)
@@ -146,7 +149,7 @@ def edit(f, prm):
     # --- shadows lift + contrast S-curve on luminance (Lab L)
     lab = cv2.cvtColor(out.astype(np.float32), cv2.COLOR_RGB2Lab); L = lab[..., 0] / 100
     sh = prm.get('shadows', 0.12); L = L + sh * (1 - smoothstep(0.0, 0.45, L)) * L * 0.9
-    c = prm.get('contrast', 0.10); L = L + c * (L - 0.5) * (1 - np.abs(2 * L - 1)) * 2
+    c = prm.get('contrast', 0.10) + (RAW_BASE['contrast'] if prm.get('_raw') else 0); L = L + c * (L - 0.5) * (1 - np.abs(2 * L - 1)) * 2
     # film fade: lift blacks, soften top
     L = 0.035 + L * (0.975 - 0.035)
     lab[..., 0] = np.clip(L, 0, 1) * 100; log.update(shadows=sh, contrast=c)
@@ -154,16 +157,19 @@ def edit(f, prm):
     A, B = lab[..., 1], lab[..., 2]; C = np.hypot(A, B); h = (np.degrees(np.arctan2(B, A)) + 360) % 360
     def band(c0, w): d = np.abs((h - c0 + 180) % 360 - 180); return np.clip(1 - d / w, 0, 1)
     green = band(130, 45); magenta = band(350, 35); skin = band(55, 20) * smoothstep(8, 18, C) * (1 - smoothstep(40, 55, C))
-    sat = 1 - 0.20 * green - prm.get('pink_desat', 0.10) * magenta - 0.04
+    pdz = prm.get('pink_desat', 0.10) if not prm.get('_raw') else RAW_BASE['pink']
+    sat = (1 - 0.20 * green - pdz * magenta - 0.04) * (RAW_BASE['sat'] if prm.get('_raw') else 1.0)
     sat = sat * (1 - skin) + skin * prm.get('skin_sat', 0.97)
     hshift = 12 * green  # greens toward softer olive
     C2 = C * sat; h2 = np.radians(h - hshift)
-    C2 = np.where(C2 > 70, 70 + 18 * np.tanh((C2 - 70) / 18), C2)  # chroma soft-clip (protects neon pinks)
+    C2 = np.where(C2 > 84, 84 + 14 * np.tanh((C2 - 84) / 14), C2)  # chroma soft-clip (rich, never neon)
     A, B = C2 * np.cos(h2), C2 * np.sin(h2)
     # --- split tone: cream highlights, warm-olive shadows
     Ln = lab[..., 0] / 100; hiw = smoothstep(0.55, 0.95, Ln); low = 1 - smoothstep(0.05, 0.35, Ln)
-    A = A + 1.2 * hiw - 0.6 * low; B = B + 4.0 * hiw + 2.0 * low
+    nm = 1 - magenta  # cream tint kept off the dress pinks (it turns them salmon/pastel)
+    A = A + 1.2 * hiw * nm - 0.6 * low; B = B + 4.0 * hiw * nm + 2.0 * low
     lab[..., 1], lab[..., 2] = A, B
+    lab[..., 0] -= 7.0 * magenta * smoothstep(0.55, 0.9, Ln) * smoothstep(15, 35, C)  # HSL: magenta luminance -  richer, unclipped pink
     # --- gentle chroma noise reduction (luma untouched: no skin smoothing)
     lab[..., 1] = cv2.GaussianBlur(lab[..., 1], (0, 0), 1.2); lab[..., 2] = cv2.GaussianBlur(lab[..., 2], (0, 0), 1.2)
     # --- selective sharpening: stronger on face/hair region (feathered), light elsewhere
@@ -175,16 +181,21 @@ def edit(f, prm):
         mask = np.maximum(mask, 0.85 * np.clip(1.4 - r, 0, 1))
     lab[..., 0] = np.clip(Lc + detail * mask * 1.1, 0, 100)
     out = cv2.cvtColor(lab, cv2.COLOR_Lab2RGB)
+    # --- final gamut soft-clip: any pixel whose max channel exceeds ~0.95 is scaled down proportionally
+    # (hue and saturation kept - a slight darkening, like an HSL luminance pull) so saturated pinks never hard-clip.
+    Yo = (out @ np.array([0.2126, 0.7152, 0.0722], np.float32))[..., None]; mxo = out.max(2, keepdims=True); lim = 0.92
+    tgt = np.where(mxo > lim, lim + (0.96 - lim) * np.tanh((mxo - lim) / (0.96 - lim)), mxo)  # ~245/255: headroom for JPEG encode overshoot
+    out = np.where(mxo > lim, out * (tgt / np.maximum(mxo, 1e-6)), out)
     # --- fine film grain (luminance, midtone-weighted, ~1.3 px)
     rng = np.random.default_rng(abs(hash(f)) % 2**32)
     n = cv2.GaussianBlur(rng.standard_normal((H, W)).astype(np.float32), (0, 0), 0.65)
     n /= n.std(); Ln = out.mean(2); wgt = 0.55 + 0.45 * (1 - np.abs(2 * Ln - 1))
-    out = np.clip(out + (n * 0.011 * wgt)[..., None], 0, 1)
+    out = np.clip(out + (n * 0.011 * wgt * (1 - smoothstep(0.93, 0.99, out.max(2))))[..., None], 0, 1)  # no grain pushing highlights to 255
     res = Image.fromarray((out * 255 + 0.5).astype(np.uint8))
     exif[274] = 1
     dst = os.path.join(P, 'EDITED_PHOTOS', os.environ.get('OUTSUB', ''), f.replace('.JPG', '_edit.jpg')); os.makedirs(os.path.dirname(dst), exist_ok=True)
     res.save(dst, quality=95, subsampling=0, exif=exif.tobytes(), icc_profile=ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB')).tobytes())
-    log.update(grain=0.011, sharpen='face/hair 0.93x r1.4, rest 0.33x', chroma_nr='gauss 1.2', pink_desat=prm.get('pink_desat', 0.10),
+    log.update(grain=0.011, sharpen='face/hair 0.93x r1.4, rest 0.33x', chroma_nr='gauss 1.2', pink_desat=(RAW_BASE['pink'] if prm.get('_raw') else prm.get('pink_desat', 0.10)), raw_base=json.dumps(RAW_BASE) if prm.get('_raw') else '',
                note=prm.get('note', ''), size=f'{W}x{H}')
     return dst, log
 rows = []

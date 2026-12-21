@@ -3,7 +3,5 @@ ANALYSIS/thumbs_raw/
 ANALYSIS/detections.json
 ANALYSIS/canon_autorotate.json
 *.pt
-# full-res edits are committed once, after the final (RAW) render, to avoid doubling ~250 MB in history
-EDITED_PHOTOS/
 ANALYSIS/faces/
 ANALYSIS/reelframes/

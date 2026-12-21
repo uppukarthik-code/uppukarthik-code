@@ -57,7 +57,7 @@ TITLE = title_layer(); CREAM = np.array([245, 236, 220], np.float32)
 rng = np.random.default_rng(7)
 cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-',
        '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=48000', '-shortest',
-       '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-r', str(FPS),
+       '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-tune', 'film', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-r', str(FPS),
        '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
        '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', f'{NF / FPS:.3f}', os.path.join(P, 'REEL', 'vaishnavi_french_colony_reel.mp4')]
 ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
@@ -71,7 +71,7 @@ for n in range(NF):
     if cur == len(shots) - 1:  # end title fades in over the last 2 s, held at 85%
         a = np.clip((tt - (TOTAL - 2.6)) / 1.2, 0, 1) * 0.85
         if a > 0: fr = fr * (1 - TITLE * a) + CREAM * TITLE * a
-    fr = fr + rng.standard_normal((OH // 2, OW // 2)).astype(np.float32).repeat(2, 0).repeat(2, 1)[..., None] * 1.6  # fine temporal grain
+    fr = fr + rng.standard_normal((OH // 2, OW // 2)).astype(np.float32).repeat(2, 0).repeat(2, 1)[..., None] * 1.3  # fine temporal grain
     ff.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
     if n % 150 == 0: print('frame', n, '/', NF, flush=True)
 ff.stdin.close(); ff.wait()

@@ -12,15 +12,16 @@ def pinkclip(a):
 R.append('## Edited photos')
 for f in sorted(os.listdir(os.path.join(P, 'EDITED_PHOTOS'))):
     if not f.endswith('.jpg'): continue
-    p = os.path.join(P, 'EDITED_PHOTOS', f); Image.open(p).verify(); im = Image.open(p); a = np.asarray(im.convert('RGB').reduce(4))
+    p = os.path.join(P, 'EDITED_PHOTOS', f); Image.open(p).verify(); im = Image.open(p); a = np.asarray(im.convert('RGB'))[::4, ::4]  # every 4th real pixel (no averaging)
     src = 'IMG_' + f[4:8] + '.JPG'
-    chk(f'{f}: decodes, {im.size[0]}x{im.size[1]}, source class {cls[src]}', im.size in ((4000, 6000), (6000, 4000)) and cls[src] in ('VAISHNAVI_SOLO', 'SOLO_WITH_BACKGROUND_PERSON'),
+    pc = pinkclip(a)
+    chk(f'{f}: decodes, {im.size[0]}x{im.size[1]}, source class {cls[src]}, dress clipping < 2%', im.size in ((4000, 6000), (6000, 4000)) and cls[src] in ('VAISHNAVI_SOLO', 'SOLO_WITH_BACKGROUND_PERSON') and pc < 0.02,
         f'dress pixels at 255: {pinkclip(a):.1%}; mean luma {a.mean():.0f}')
 R.append('\n## Carousel'); plan = json.load(open(os.path.join(P, 'REPORTS', 'carousel_plan.json')))
 chk(f'{len(plan)} slides (8-10 required)', 8 <= len(plan) <= 10)
 for l in plan:
     im = Image.open(os.path.join(P, 'CAROUSEL', l['file'])); a = np.asarray(im)
-    chk(f"{l['file']} 1080x1350 sRGB JPEG, source {l['source']} ({cls[l['source']]})", im.size == (1080, 1350) and im.format == 'JPEG' and cls[l['source']] in ('VAISHNAVI_SOLO', 'SOLO_WITH_BACKGROUND_PERSON'),
+    chk(f"{l['file']} 1080x1350 sRGB JPEG, source {l['source']} ({cls[l['source']]}), dress clipping < 2%", im.size == (1080, 1350) and im.format == 'JPEG' and cls[l['source']] in ('VAISHNAVI_SOLO', 'SOLO_WITH_BACKGROUND_PERSON') and pinkclip(a) < 0.02,
         f"upsample-free (source px per output px {l['source_px_per_output_px']}); dress at 255: {pinkclip(a):.1%}")
 R.append('\n## Cover')
 for f, sz in (('reel_cover_1080x1920.jpg', (1080, 1920)), ('reel_cover_grid_preview_1080x1350.jpg', (1080, 1350))):

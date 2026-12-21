@@ -25,3 +25,15 @@ def crop_box(f, W, H, aspect, spec):
         y0 = fy - spec.get('face_y', 0.33) * ch
     x0 = min(max(cx - cw / 2, 0), W - cw); y0 = min(max(y0, 0), H - ch)
     return [x0, y0, cw, ch]
+
+def finish(img, amount=0.35, radius=0.8):
+    """Output sharpening after downscale, faded out near the top of the range so halos never push the
+    saturated dress pinks to 255 (a plain UnsharpMask did)."""
+    import numpy as np, cv2
+    from PIL import Image
+    a = np.asarray(img).astype(np.float32) / 255
+    blur = cv2.GaussianBlur(a, (0, 0), radius); mx = a.max(2, keepdims=True)
+    w = amount * (1 - np.clip((mx - 0.80) / (0.94 - 0.80), 0, 1))
+    out = a + (a - blur) * w
+    m2 = out.max(2, keepdims=True); out = np.where(m2 > 0.96, out * (0.96 / np.maximum(m2, 1e-6)), out)  # scale (keep hue/sat), never clip
+    return Image.fromarray((np.clip(out, 0, 1) * 255 + 0.5).astype(np.uint8))
