@@ -8,3 +8,11 @@
 | French Colony | `VAISHNAVI_PROJECT/` | Alternate | Set 1: Canon R8 frames graded from RAW (none of her favourites are in this download) |
 
 Each folder has its own README with specs, QC results and captions.
+
+## Instagram Reels (cinematic re-edit)
+
+`Instagram_Reels/` holds two new Reels rebuilt from the FINAL sets above, following the professional Reel brief:
+- `01_Beach_Cinematic_Reel.mp4` (21.0 s)
+- `02_French_Town_Vintage_Reel.mp4` (20.3 s)
+
+The folder also has the edit configurations, a music cue sheet with beat guides, contact sheets and QC (PASS). See `Instagram_Reels/README.md`.
