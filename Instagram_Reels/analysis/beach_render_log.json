@@ -3,7 +3,7 @@
  "output": "01_Beach_Cinematic_Reel.mp4",
  "total_s": 21.0,
  "frames": 630,
- "reel_median_subject_luma": 0.404,
+ "reel_median_subject_luma": 0.425,
  "shots": [
   {
    "shot": 1,
@@ -43,13 +43,13 @@
    "speed": 1.0,
    "scale": "1.000->1.070",
    "transition_in": "match cut",
-   "trim_ev": -0.19,
+   "trim_ev": -0.109,
    "subject_luma_before_trim": 0.455,
    "purpose": "Match cut: hair blowing left -> her walk away, same leftward drift; tilt to the sandals"
   },
   {
    "shot": 4,
-   "source": "IMG_2834.jpg",
+   "source": "IMG_2790.jpg",
    "start_s": 7.5,
    "dur_s": 2.25,
    "beats": 3,
@@ -57,9 +57,9 @@
    "speed": 1.0,
    "scale": "1.000->0.950",
    "transition_in": "cut",
-   "trim_ev": 0.004,
-   "subject_luma_before_trim": 0.403,
-   "purpose": "Seated portrait on the boat, direct smile"
+   "trim_ev": -0.2,
+   "subject_luma_before_trim": 0.555,
+   "purpose": "Standing against the painted fishing boat, direct smile"
   },
   {
    "shot": 5,
@@ -71,7 +71,7 @@
    "speed": 1.0,
    "scale": "0.950->0.950",
    "transition_in": "cut",
-   "trim_ev": -0.081,
+   "trim_ev": 0.0,
    "subject_luma_before_trim": 0.425,
    "purpose": "Along the shoreline, sandals in hand, looking back"
   },
@@ -85,7 +85,7 @@
    "speed": 0.75,
    "scale": "0.850->0.797",
    "transition_in": "cut",
-   "trim_ev": -0.004,
+   "trim_ev": 0.077,
    "subject_luma_before_trim": 0.405,
    "purpose": "Playful kick through the water, spray (0.75x)"
   },
@@ -105,15 +105,29 @@
   },
   {
    "shot": 8,
-   "source": "IMG_3270.jpg",
+   "source": "IMG_3127.jpg",
    "start_s": 17.25,
-   "dur_s": 3.75,
-   "beats": 5,
+   "dur_s": 1.5,
+   "beats": 2,
    "cut_on_beat": 24,
+   "speed": 1.0,
+   "scale": "1.000->0.940",
+   "transition_in": "cut",
+   "trim_ev": -0.009,
+   "subject_luma_before_trim": 0.427,
+   "purpose": "Reaching toward the camera, smiling - pulls the viewer in before the close"
+  },
+  {
+   "shot": 9,
+   "source": "IMG_3270.jpg",
+   "start_s": 18.75,
+   "dur_s": 2.25,
+   "beats": 3,
+   "cut_on_beat": 26,
    "speed": 1.0,
    "scale": "1.000->0.900",
    "transition_in": "cut",
-   "trim_ev": 0.134,
+   "trim_ev": 0.2,
    "subject_luma_before_trim": 0.371,
    "purpose": "Closing - her warmest smile, longest push, settles and holds"
   }

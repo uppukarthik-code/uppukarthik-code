@@ -32,13 +32,14 @@ The analysis is in `analysis/source_analysis.json`. It has per-shot luma, sharpn
 | Hook: walking through waves | IMG_3181 | Striding toward camera out of the surf. Has forward motion, so it reads instantly as a hook. | IMG_2866 (laughing in the surf, the old hook): a static pose with less movement |
 | Hair close-up, 0.8x | IMG_2966 | Wind through her curls, eyes closed. The strongest texture shot in the set. | IMG_2845 (sunglasses at the boats): eyes hidden |
 | Match cut: hair → walking | IMG_2913 | The hair blows left, and she walks away to the left looking back, so the leftward drift carries through the cut. | — |
-| Seated portrait | IMG_2834 | Seated on the painted hull with a direct smile. The sharpest face in the set (subject sharpness 3128). | IMG_2790: same location, wider, weaker expression |
+| Portrait at the boats (replaces the seated shot) | IMG_2790 | Standing against the painted fishing boat, direct smile, framed knee-up. Same location and mood as the seated frame. | IMG_2834 (seated on the hull): **removed at Vaishnavi's request**, because the seated pose shows her tummy. IMG_2845 (also seated, sunglasses): same issue, and her eyes are hidden |
 | Shoreline walk | IMG_2857 | Sandals in hand, looking back along the water line (one of her picks). | — |
 | Playful water, 0.75x | IMG_3139 | Kick through the waves, spray in the air (her pick). | IMG_3167 (twirl): too similar in energy, cut for length |
 | Standing against the sea (wide) | IMG_2989 | The widest, quietest frame. Gives the reel room to breathe before the close. She is small in this frame, so it is used wide and never pushed in close. | IMG_3031 (dune grass): a different location, breaks continuity |
+| Lead-in to the close | IMG_3127 | Reaching toward the camera, smiling. Added so the 17–21 s stretch isn't one photo; it pulls the viewer in just before the close. | — |
 | Closing smile | IMG_3270 | Her warmest, closest smile. It closed the old reel as well, because nothing else lands as well. | — |
 
-**Dropped as redundant:** IMG_2866, IMG_2845, IMG_2790, IMG_3167, IMG_3127 and IMG_3031. In the old 27.5 s reel these repeated a beat already made by a stronger frame. Cutting to 21 s needed 6 of the 14 to go.
+**Dropped:** IMG_2866, IMG_2845, IMG_3167 and IMG_3031 as redundant; IMG_2834 at Vaishnavi's request. In the old 27.5 s reel these repeated a beat already made by a stronger frame. Cutting to 21 s needed 6 of the 14 to go.
 
 ## 3. French Town: selection
 
@@ -67,4 +68,4 @@ The analysis is in `analysis/source_analysis.json`. It has per-shot luma, sharpn
 2. **No ambient sound.** The sources carry a silent AAC track, so there is no wave or street sound to keep or layer.
 3. **The two named videos were not found.** If they exist, the edit can be redone from them; the configs in `scripts/` can be pointed at new sources.
 4. **French Town opener (DSC07962):** the photographer framed her head against the left edge of the photo. The crop starts at x = 0 and her ear touches the frame edge. Eyes, nose and mouth are inside the frame.
-5. **Skin-tone QC** could sample only faces large enough and not behind sunglasses: 3 beach shots and 2 French Town shots.
+5. **Skin-tone QC** could sample only faces large enough and not behind sunglasses: 4 beach shots and 2 French Town shots.

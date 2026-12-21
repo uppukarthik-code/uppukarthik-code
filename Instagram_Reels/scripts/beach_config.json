@@ -106,12 +106,15 @@
    "purpose": "Match cut: hair blowing left -> her walk away, same leftward drift; tilt to the sandals"
   },
   {
-   "source": "IMG_2834.jpg",
+   "source": "IMG_2790.jpg",
    "beats": 3,
    "crop": {
-    "mode": "portrait",
-    "zoom": 0.85,
-    "face_y": 0.28
+    "mode": "manual",
+    "box": [
+     0.2,
+     0.3,
+     0.44
+    ]
    },
    "move": {
     "s": [
@@ -120,7 +123,7 @@
     ]
    },
    "transition": "cut",
-   "purpose": "Seated portrait on the boat, direct smile"
+   "purpose": "Standing against the painted fishing boat, direct smile"
   },
   {
    "source": "IMG_2857.jpg",
@@ -176,8 +179,28 @@
    "purpose": "Standing against the sea - widest frame, slow pull-out"
   },
   {
+   "source": "IMG_3127.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.12,
+     0.1,
+     0.75
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Reaching toward the camera, smiling - pulls the viewer in before the close"
+  },
+  {
    "source": "IMG_3270.jpg",
-   "beats": 5,
+   "beats": 3,
    "crop": {
     "mode": "portrait",
     "zoom": 0.75,

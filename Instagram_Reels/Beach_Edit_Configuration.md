@@ -1,6 +1,6 @@
 # 01_Beach_Cinematic_Reel.mp4: edit configuration
 
-**Final duration:** 21.00 s, 630 frames. The target was 20–23 s.
+**Final duration:** 21.00 s, 630 frames, 9 shots. The target was 20–23 s.
 **Mood:** muted coastal film. The red top stays vibrant, the water does not go turquoise, and skin stays natural.
 **Rebuild:** `python3 scripts/render_reel.py scripts/beach_config.json`. The configuration is the single source of truth; this page describes it.
 
@@ -10,16 +10,17 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 0.00 | 2.25 | 3 | IMG_3181 | Hook: striding out of the waves | 1.0 | 1.00 → 0.93 push | open | +0.20 EV |
 | 2 | 2.25 | 3.00 | 4 | IMG_2966 | Wind through her curls, eyes closed | **0.8x** | 0.98 → 0.93, slight left drift | cut | −0.20 EV |
-| 3 | 5.25 | 2.25 | 3 | IMG_2913 | Walking away, looking back; tilt to the sandals | 1.0 | 1.00 → 1.07 pull, tilt down | **match cut** (hair → walk, leftward drift) | −0.19 EV |
-| 4 | 7.50 | 2.25 | 3 | IMG_2834 | Seated portrait on the boat | 1.0 | 1.00 → 0.95 push | cut | 0.00 EV |
-| 5 | 9.75 | 2.25 | 3 | IMG_2857 | Shoreline walk, sandals in hand | 1.0 | lateral drift at 0.95 | cut | −0.08 EV |
-| 6 | 12.00 | 3.00 | 4 | IMG_3139 | Kick through the water | **0.75x** | 0.85 → 0.80 push | cut | 0.00 EV |
+| 3 | 5.25 | 2.25 | 3 | IMG_2913 | Walking away, looking back; tilt to the sandals | 1.0 | 1.00 → 1.07 pull, tilt down | **match cut** (hair → walk, leftward drift) | −0.11 EV |
+| 4 | 7.50 | 2.25 | 3 | IMG_2790 | Portrait against the painted fishing boat, direct smile (knee-up crop) | 1.0 | 1.00 → 0.95 push | cut | −0.20 EV |
+| 5 | 9.75 | 2.25 | 3 | IMG_2857 | Shoreline walk, sandals in hand | 1.0 | lateral drift at 0.95 | cut | 0.00 EV |
+| 6 | 12.00 | 3.00 | 4 | IMG_3139 | Kick through the water | **0.75x** | 0.85 → 0.80 push | cut | +0.08 EV |
 | 7 | 15.00 | 2.25 | 3 | IMG_2989 | Standing against the sea (widest) | 1.0 | 0.94 → 1.00 pull-out | **dissolve 0.50 s** (15.00–15.50) | +0.20 EV |
-| 8 | 17.25 | 3.75 | 5 | IMG_3270 | Closing smile close-up | 1.0 | 1.00 → 0.90 push, holds the last 0.5 s | cut | +0.13 EV |
+| 8 | 17.25 | 1.50 | 2 | IMG_3127 | Reaching toward the camera, smiling | 1.0 | 1.00 → 0.94 push | cut | −0.01 EV |
+| 9 | 18.75 | 2.25 | 3 | IMG_3270 | Closing smile close-up | 1.0 | 1.00 → 0.90 push, holds the last 0.5 s | cut | +0.20 EV |
 
 The scale is the fraction of the source frame shown: below 1.0 is a push in, above 1.0 is a pull out. Every move uses sine easing with sub-pixel affine sampling.
 
-**Transitions:** 6 hard cuts (75 %), 1 match cut and 1 dissolve. This matches the brief's split of 70–80 % clean cuts, one match cut and one subtle dissolve. Every cut lands on a whole beat; QC confirmed each cut frame against the plan.
+**Transitions:** 7 hard cuts (78 %), 1 match cut and 1 dissolve. This matches the brief's split of 70–80 % clean cuts, one match cut and one subtle dissolve. Every cut lands on a whole beat; QC confirmed each cut frame against the plan.
 
 **Slow motion:** the sources are stills. "0.8x" means the shot travels 80 % of its planned camera move over its length, so it moves visibly slower than the shots around it. No frames are interpolated.
 
@@ -46,7 +47,7 @@ The scale is the fraction of the source frame shown: below 1.0 is a push in, abo
 - **No turquoise water:** hue 185° ±25° is muted to 0.82x saturation.
 - **Natural skin:** a skin limiter keeps hue 25° ±18° within 0.97–1.03x of its original saturation, whatever the global moves do.
 
-QC skin check: hue 23–26°, saturation 39–41 % across the 3 measurable faces.
+QC skin check: hue 23–31°, saturation 28–41 % across the 4 measurable faces. IMG_2790 is the slightly paler, more yellow one: it was shot in flatter overcast light, and the grade leaves skin as the photographer delivered it.
 
 ## Export
 

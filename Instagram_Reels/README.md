@@ -2,7 +2,7 @@
 
 | File | What it is |
 |---|---|
-| `01_Beach_Cinematic_Reel.mp4` | 21.00 s, muted coastal film look, 8 shots |
+| `01_Beach_Cinematic_Reel.mp4` | 21.00 s, muted coastal film look, 9 shots |
 | `02_French_Town_Vintage_Reel.mp4` | 20.27 s, 1990s French postcard look, 9 shots, "Pondichéry" end caption |
 | `Shot_Selection_Report.md` | Source analysis, what was chosen and dropped and why, limitations |
 | `Beach_Edit_Configuration.md` / `French_Town_Edit_Configuration.md` | Timeline, speeds, transitions, grade, protections, export, captions |

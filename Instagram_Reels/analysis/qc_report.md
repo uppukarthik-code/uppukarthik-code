@@ -6,7 +6,7 @@
 - [x] **PASS** 30 fps (30/1)
 - [x] **PASS** H.264 High, yuv420p
 - [x] **PASS** Rec.709 tags (bt709/bt709/bt709)
-- [x] **PASS** Video bitrate 15.8 Mbps (12-20)
+- [x] **PASS** Video bitrate 15.9 Mbps (12-20)
 - [x] **PASS** Audio aac 48000 Hz
 - [x] **PASS** Audio length 21.00 s matches video 21.00 s
 - [x] **PASS** Fast start (moov before mdat: ftyp moov free mdat)
@@ -14,11 +14,11 @@
 - [x] **PASS** No black frames (blackdetect >= 0.1 s)
 - [x] **PASS** No frozen sections (freezedetect >= 0.5 s)
 - [x] **PASS** No exact repeated frames (630 frames)
-- [x] **PASS** Hard cuts land exactly on the planned beat frames (6 cuts)
-- [x] **PASS** dissolve 0.50s into shot 7 is gradual (max frame change 1.8 vs cut threshold 10.0)
+- [x] **PASS** Hard cuts land exactly on the planned beat frames (7 cuts)
+- [x] **PASS** dissolve 0.50s into shot 7 is gradual (max frame change 2.0 vs cut threshold 10.0)
 - [x] **PASS** Eyes and nose fully inside the frame (63 sampled frames, every 1/3 s)
 - [x] **PASS** Eyes clear of Instagram top bar / caption area / side buttons
-- [x] **PASS** Skin tone consistent across the 3 shots with a face large enough to sample (hue 23-26 deg, saturation 39-41%) — 2834: 26 deg/39%, 2989: 23 deg/41%, 3270: 23 deg/41%
+- [x] **PASS** Skin tone consistent across the 4 shots with a face large enough to sample (hue 23-31 deg, saturation 28-41%) — 2790: 31 deg/28%, 2989: 23 deg/35%, 3127: 23 deg/34%, 3270: 23 deg/41%
 
 ## 02_French_Town_Vintage_Reel.mp4
 

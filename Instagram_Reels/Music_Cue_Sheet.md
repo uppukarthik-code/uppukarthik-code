@@ -21,11 +21,12 @@ To check a song section against the edit, play it over the click in any editor.
 | — | 0.00 | 1 | Hook: walking out of the waves |
 | cut | 2.25 | 4 | Hair close-up (0.8x) |
 | match cut | 5.25 | 8 | Walking away |
-| cut | 7.50 | 11 | Seated portrait |
+| cut | 7.50 | 11 | Portrait at the boat |
 | cut | 9.75 | 14 | Shoreline walk |
 | cut | 12.00 | 17 | Kick through the water (0.75x) |
 | dissolve 0.50 s | 15.00–15.50 | 21 | Wide against the sea |
-| cut | 17.25 | 24 | **Closing smile: put the musical lift here** |
+| cut | 17.25 | 24 | Reaching toward the camera: **start the musical lift here** |
+| cut | 18.75 | 26 | Closing smile |
 | end | 21.00 | — | Holds from 20.50 s |
 
 **Song preferences (from the brief, in order):**
@@ -33,7 +34,7 @@ To check a song section against the edit, play it over the click in any editor.
 2. **Pavizha Mazha** (*Athiran*)
 3. **Anthaathi** (*96*)
 
-**Which section to use:** a 21 s stretch that starts quietly and has its first strong vocal phrase or swell about 17 s in, so it lands on the closing smile. A soft instrumental intro going into the first vocal line usually does this. In Instagram's picker, drag the start point until the swell hits the 17.25 s cut. Keep the waves-and-hair opening (0–5 s) gentle, with no heavy downbeat.
+**Which section to use:** a 21 s stretch that starts quietly and has its first strong vocal phrase or swell about 17 s in, so it lifts as she reaches toward the camera and carries into the closing smile. A soft instrumental intro going into the first vocal line usually does this. In Instagram's picker, drag the start point until the swell hits the 17.25 s cut. Keep the waves-and-hair opening (0–5 s) gentle, with no heavy downbeat.
 
 ## 02 French Town: cut points
 
