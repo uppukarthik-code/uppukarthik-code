@@ -1,0 +1,22 @@
+output,source,grade,strength,reshape,file,size
+369A1161_edit.jpg,camera/369A1161.JPG,learned photographer grade (33^3 LUT),0.75,none,"graded, q95 4:4:4",3840x5760
+369A1155_edit.jpg,camera/369A1155.JPG,learned photographer grade (33^3 LUT),0.75,none,"graded, q95 4:4:4",3840x5760
+369A1087_edit.jpg,camera/369A1087.JPG,learned photographer grade (33^3 LUT),0.75,none,"graded, q95 4:4:4",3840x5760
+369A1099_edit.jpg,camera/369A1099.JPG,learned photographer grade (33^3 LUT),0.75,none,"graded, q95 4:4:4",3840x5760
+IMG_3239_edit.jpg,camera/IMG_3239.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3244_edit.jpg,camera/IMG_3244.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3297_edit.jpg,camera/IMG_3297.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3354_edit.jpg,camera/IMG_3354.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3367_edit.jpg,camera/IMG_3367.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3384_edit.jpg,photo123/IMG_3384.jpg,photographer's Lightroom edit kept as delivered,,none,byte-identical copy (MD5 verified),4000x6000
+IMG_3387_edit.jpg,photo123/IMG_3387.jpg,photographer's Lightroom edit kept as delivered,,none,byte-identical copy (MD5 verified),4000x6000
+IMG_3420_edit.jpg,camera/IMG_3420.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3442_edit.jpg,camera/IMG_3442.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3469_edit.jpg,camera/IMG_3469.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3503_edit.jpg,camera/IMG_3503.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3517_edit.jpg,camera/IMG_3517.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3527_edit.jpg,camera/IMG_3527.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3535_edit.jpg,camera/IMG_3535.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3561_edit.jpg,camera/IMG_3561.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3569_edit.jpg,camera/IMG_3569.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000
+IMG_3691_edit.jpg,camera/IMG_3691.JPG,learned photographer grade (33^3 LUT),1.0,none,"graded, q95 4:4:4",4000x6000

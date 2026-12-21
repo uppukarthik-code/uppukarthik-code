@@ -1,0 +1,132 @@
+[
+ {
+  "slide": 1,
+  "file": "01_3535.jpg",
+  "source": "IMG_3535.jpg",
+  "role": "Hero - reaching out to the camera, wind in her hair",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 2,
+  "file": "02_3420.jpg",
+  "source": "IMG_3420.jpg",
+  "role": "Hand in hand with the little one through the surf",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 3,
+  "file": "03_3387.jpg",
+  "source": "IMG_3387.jpg",
+  "role": "Close - windswept, red lips (photographer's edit)",
+  "crop_px": [
+   0,
+   938,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 4,
+  "file": "04_1161.jpg",
+  "source": "369A1161.jpg",
+  "role": "Cheek to cheek with the baby",
+  "crop_px": [
+   0,
+   577,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 5,
+  "file": "05_3503.jpg",
+  "source": "IMG_3503.jpg",
+  "role": "The twirl - dress swinging in the shallows",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 6,
+  "file": "06_3239.jpg",
+  "source": "IMG_3239.jpg",
+  "role": "The baby in his striped shirt, thumb in mouth",
+  "crop_px": [
+   0,
+   68,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 7,
+  "file": "07_3442.jpg",
+  "source": "IMG_3442.jpg",
+  "role": "Splashing through the waves together",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 8,
+  "file": "08_3517.jpg",
+  "source": "IMG_3517.jpg",
+  "role": "Detail - lace, necklace and a shy smile",
+  "crop_px": [
+   0,
+   0,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 9,
+  "file": "09_3691.jpg",
+  "source": "IMG_3691.jpg",
+  "role": "Walking into the sea, hand in hand",
+  "crop_px": [
+   0,
+   479,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 10,
+  "file": "10_3527.jpg",
+  "source": "IMG_3527.jpg",
+  "role": "Closing - face up to the sky",
+  "crop_px": [
+   0,
+   540,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ }
+]
