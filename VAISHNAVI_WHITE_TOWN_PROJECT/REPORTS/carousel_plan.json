@@ -1,0 +1,132 @@
+[
+ {
+  "slide": 1,
+  "file": "01_07970.jpg",
+  "source": "DSC07970.jpg",
+  "role": "Hero - flower in her hair, hand at her ear, warm smile",
+  "crop_px": [
+   0,
+   513,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 2,
+  "file": "02_08126.jpg",
+  "source": "DSC08126.jpg",
+  "role": "The bougainvillea wall - full length, the street and the colour",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 3,
+  "file": "03_07962.jpg",
+  "source": "DSC07962.jpg",
+  "role": "Detail - smelling the flowers",
+  "crop_px": [
+   0,
+   636,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 4,
+  "file": "04_07926.jpg",
+  "source": "DSC07926.jpg",
+  "role": "Walking down the middle of the tree-lined street",
+  "crop_px": [
+   0,
+   1261,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 5,
+  "file": "05_08076.jpg",
+  "source": "DSC08076.jpg",
+  "role": "Leaning back on the staircase railing",
+  "crop_px": [
+   0,
+   975,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 6,
+  "file": "06_07974.jpg",
+  "source": "DSC07974.jpg",
+  "role": "Close - looking back over her shoulder, flower in her hair",
+  "crop_px": [
+   0,
+   272,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 7,
+  "file": "07_08209.jpg",
+  "source": "DSC08209.jpg",
+  "role": "The yellow colonial facade - she is small among the plants",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 8,
+  "file": "08_07989.jpg",
+  "source": "DSC07989.jpg",
+  "role": "Hand on her head against the white wall",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 9,
+  "file": "09_07966.jpg",
+  "source": "DSC07966.jpg",
+  "role": "Soft smile, flower in her hair",
+  "crop_px": [
+   0,
+   804,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 10,
+  "file": "10_08160.jpg",
+  "source": "DSC08160.jpg",
+  "role": "Closing - twirling under the bougainvillea",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ }
+]
