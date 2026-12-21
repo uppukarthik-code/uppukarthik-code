@@ -19,7 +19,7 @@ def lst(d, desc=None):
     return out
 plan = {l['file']: f"Slide {l['slide']}: {l['role']}" for l in json.load(open(os.path.join(P, 'REPORTS', 'carousel_plan.json')))}
 qc = open(os.path.join(P, 'REPORTS', 'qc_report.md')).read().strip().splitlines()[-1]
-L = ['# Vaishnavi - beach portrait editorial ("By the sea")', '',
+L = ['# Vaishnavi - beach portrait editorial ("By the sea")', '', '> **Alternate, not final.** The final beach version is the photographer\'s edit in `VAISHNAVI_BEACH_PRO_PROJECT/`.', '',
      'Second set, from the shared Drive `beach` folder. Canon EOS R8 + RF 50mm F1.8 STM (all selected frames); the folder also holds 133 Canon EOS 5D Mark III frames.', '',
      f'QC: {qc}  (details: `REPORTS/qc_report.md`)', '',
      '## What was done',

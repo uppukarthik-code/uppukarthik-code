@@ -1,5 +1,7 @@
 # Vaishnavi - beach ("By the sea"), photographer's edit
 
+> **FINAL beach version** (chosen by the client). The RAW-graded version in `VAISHNAVI_BEACH_PROJECT/` is kept only as an alternate.
+
 Rebuild of the beach set from the photographer's own Lightroom edits instead of my RAW grade. The RAW version stays unchanged in `VAISHNAVI_BEACH_PROJECT/`.
 
 QC: **Overall: PASS**  (details: `REPORTS/qc_report.md`)

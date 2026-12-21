@@ -19,7 +19,7 @@ def lst(d, desc=None):
     return out
 plan = {l['file']: f"Slide {l['slide']}: {l['role']}" for l in json.load(open(os.path.join(P, 'REPORTS', 'carousel_plan.json')))}
 qc = open(os.path.join(P, 'REPORTS', 'qc_report.md')).read().strip().splitlines()[-1]
-L = ['# Vaishnavi - beach ("By the sea"), photographer\'s edit', '',
+L = ['# Vaishnavi - beach ("By the sea"), photographer\'s edit', '', '> **FINAL beach version** (chosen by the client). The RAW-graded version in `VAISHNAVI_BEACH_PROJECT/` is kept only as an alternate.', '',
      'Rebuild of the beach set from the photographer\'s own Lightroom edits instead of my RAW grade. The RAW version stays unchanged in `VAISHNAVI_BEACH_PROJECT/`.', '',
      f'QC: {qc}  (details: `REPORTS/qc_report.md`)', '',
      '## What was done',

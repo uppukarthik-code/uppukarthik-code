@@ -1,5 +1,7 @@
 # Vaishnavi - beach portrait editorial ("By the sea")
 
+> **Alternate, not final.** The final beach version is the photographer's edit in `VAISHNAVI_BEACH_PRO_PROJECT/`.
+
 Second set, from the shared Drive `beach` folder. Canon EOS R8 + RF 50mm F1.8 STM (all selected frames); the folder also holds 133 Canon EOS 5D Mark III frames.
 
 QC: **Overall: PASS**  (details: `REPORTS/qc_report.md`)
