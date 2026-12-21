@@ -3,17 +3,17 @@ import os, sys, json
 from PIL import Image, ImageFilter, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(__file__)); from crops import crop_box, finish
 P = sys.argv[1]
-ORDER = [  # same story as the RAW beach carousel; photographer's edits (slides 1, 5, 8, 10 are her four reference photos)
- ('IMG_2857.jpg', 'Hero - looking back over her shoulder, sandals in hand, surf (her reference photo)', {'mode': 'full', 'foot_bias': 0.6}),
+ORDER = [  # photographer's edits; slides 1, 3, 5, 6, 7, 8, 10 are the seven beach photos Vaishnavi picked
+ ('IMG_2857.jpg', 'Hero - looking back over her shoulder, sandals in hand, surf (her pick)', {'mode': 'full', 'foot_bias': 0.6}),
  ('IMG_2966.jpg', 'Wind in her hair - eyes closed, smiling', {'mode': 'portrait', 'zoom': 0.85, 'face_y': 0.38}),
+ ('IMG_2989.jpg', 'Standing in the surf, looking out to sea (her pick)', {'mode': 'full', 'foot_bias': 0.45}),
  ('IMG_2834.jpg', 'The fishing boats - seated on the hull, direct smile', {'mode': 'portrait', 'zoom': 1.0, 'face_y': 0.24}),
- ('IMG_2902.jpg', 'Detail - her sandals left on the sand, her a soft shape behind', {'mode': 'manual', 'box': [0.0, 0.1667, 1.0]}),
- ('IMG_2866.jpg', 'Laughing in the surf (her reference photo)', {'mode': 'full', 'foot_bias': 0.55}),
- ('IMG_3101.jpg', 'Hand in her hair - soft smile to camera', {'mode': 'portrait', 'zoom': 1.0, 'face_y': 0.36}),
- ('IMG_3154.jpg', 'Arms open at the water line', {'mode': 'full', 'foot_bias': 0.6}),
- ('IMG_2956.jpg', 'Seated on the sand, looking out to sea (her reference photo)', {'mode': 'manual', 'box': [0.13, 0.0, 0.5333]}),
+ ('IMG_2866.jpg', 'Laughing in the surf (her pick)', {'mode': 'full', 'foot_bias': 0.55}),
+ ('IMG_3139.jpg', 'A kick through the waves, spray flying (her pick)', {'mode': 'full', 'foot_bias': 0.45}),
+ ('IMG_2956.jpg', 'Seated on the sand, looking out to sea (her pick)', {'mode': 'manual', 'box': [0.13, 0.0, 0.5333]}),
+ ('IMG_3167.jpg', 'Twirling at the water line, arms out (her pick)', {'mode': 'full', 'foot_bias': 0.45}),
  ('IMG_3270.jpg', 'Close - wind-blown curls, her warmest smile', {'mode': 'portrait', 'zoom': 1.0, 'face_y': 0.40}),
- ('IMG_2888.jpg', 'Closing - profile to the sea, sandals in hand (her reference photo)', {'mode': 'full', 'foot_bias': 0.6}),
+ ('IMG_2888.jpg', 'Closing - profile to the sea, sandals in hand (her pick)', {'mode': 'full', 'foot_bias': 0.6}),
 ]
 SRCD = os.path.join(P, 'EDITED_PHOTOS', os.environ.get('SRCSUB', ''))
 OUT = os.path.join(P, os.environ.get('OUTDIR', 'CAROUSEL')); os.makedirs(OUT, exist_ok=True); for_old = [os.remove(os.path.join(OUT, x)) for x in os.listdir(OUT) if x.endswith('.jpg')]

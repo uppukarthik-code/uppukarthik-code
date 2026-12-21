@@ -8,21 +8,22 @@ sys.path.insert(0, os.path.dirname(__file__)); from crops import crop_box
 P = sys.argv[1]; FPS = 30; OW, OH = 1080, 1920; BPM = 96; BEAT = 60 / BPM
 # shot: source, beats, crop spec (9:16 base box), move (s0->s1 scale of base box, pan dx/dy in box fractions), transition IN, purpose
 SB = [
- ('IMG_2866.jpg', 3, {'mode': 'portrait', 'zoom': 0.80, 'face_y': 0.32}, dict(s=(1.00, 0.93)), 'open', 'Hook - laughing in the surf (her reference photo)'),
+ ('IMG_2866.jpg', 3, {'mode': 'portrait', 'zoom': 0.80, 'face_y': 0.32}, dict(s=(1.00, 0.93)), 'open', 'Hook - laughing in the surf (her pick)'),
  ('IMG_2966.jpg', 2, {'mode': 'portrait', 'zoom': 0.75, 'face_y': 0.32}, dict(s=(0.96, 0.94), dx=(0.01, -0.01)), 'cut', 'Wind through her curls, eyes closed'),
  ('IMG_2845.jpg', 2, {'mode': 'portrait', 'zoom': 0.85, 'face_y': 0.26}, dict(s=(1.0, 0.95)), 'cut', 'The boats - sunglasses, hand in her hair'),
  ('IMG_2790.jpg', 3, {'mode': 'full', 'foot_bias': 0.55}, dict(s=(0.92, 1.0)), 'cut', 'Establishing - leaning on the painted fishing boat, gentle pull-out'),
  ('IMG_2834.jpg', 2, {'mode': 'portrait', 'zoom': 0.85, 'face_y': 0.28}, dict(s=(1.0, 0.95)), 'cut', 'Seated on the hull, direct smile'),
  ('IMG_2913.jpg', 3, {'mode': 'manual', 'box': [0.22, 0.25, 0.5625]}, dict(s=(1.0, 1.07), dy=(-0.01, 0.065)), 'cut', 'Walking away, looking back - tilt down to her sandals left on the sand'),
- ('IMG_2857.jpg', 3, {'mode': 'full', 'foot_bias': 0.6}, dict(s=(0.95, 0.95), dx=(-0.03, 0.03)), 'cut', 'Looking back, sandals in hand (her reference photo), lateral drift'),
- ('IMG_3164.jpg', 2, {'mode': 'full', 'foot_bias': 0.5}, dict(s=(1.0, 0.94)), 'cut', 'A kick through the shallows'),
+ ('IMG_2857.jpg', 3, {'mode': 'full', 'foot_bias': 0.6}, dict(s=(0.95, 0.95), dx=(-0.03, 0.03)), 'cut', 'Looking back, sandals in hand (her pick), lateral drift'),
+ ('IMG_2989.jpg', 2, {'mode': 'full', 'foot_bias': 0.45}, dict(s=(0.96, 0.96), dx=(0.02, -0.02)), 'cut', 'Standing in the surf, looking out to sea (her pick)'),
+ ('IMG_3139.jpg', 2, {'mode': 'full', 'foot_bias': 0.45}, dict(s=(1.0, 0.94)), 'cut', 'A kick through the waves, spray flying (her pick)'),
  ('IMG_3181.jpg', 2, {'mode': 'full', 'foot_bias': 0.55}, dict(s=(0.97, 0.97), dy=(0.01, -0.01)), 'match cut', 'Match: movement continues - striding out of the surf'),
- ('IMG_3154.jpg', 3, {'mode': 'full', 'foot_bias': 0.6}, dict(s=(1.0, 0.93)), 'cut', 'Arms open at the water line'),
+ ('IMG_3167.jpg', 3, {'mode': 'full', 'foot_bias': 0.45}, dict(s=(1.0, 0.93)), 'cut', 'Twirling at the water line, arms out (her pick)'),
  ('IMG_3127.jpg', 2, {'mode': 'portrait', 'zoom': 0.85, 'face_y': 0.30}, dict(s=(1.0, 0.95)), 'cut', 'Reaching toward the camera'),
  ('IMG_3031.jpg', 3, {'mode': 'full', 'foot_bias': 0.5}, dict(s=(1.0, 1.0), dy=(-0.04, 0.02)), 'cut', 'Breath - alone on the dune grass, sky and space'),
- ('IMG_2956.jpg', 3, {'mode': 'manual', 'box': [0.17, 0.0, 0.375]}, dict(s=(1.0, 0.94)), 'dissolve 0.40s', 'Seated, looking out to sea (her reference photo)'),
+ ('IMG_2956.jpg', 3, {'mode': 'manual', 'box': [0.17, 0.0, 0.375]}, dict(s=(1.0, 0.94)), 'dissolve 0.40s', 'Seated, looking out to sea (her pick)'),
  ('IMG_3270.jpg', 3, {'mode': 'portrait', 'zoom': 0.75, 'face_y': 0.38}, dict(s=(1.0, 0.90)), 'cut', 'Climax - closest, warmest smile, longest push'),
- ('IMG_2888.jpg', 6, {'mode': 'full', 'foot_bias': 0.6}, dict(s=(0.90, 0.97)), 'dissolve 0.60s', 'Closing - profile to the sea (her reference photo); small BY THE SEA title'),
+ ('IMG_2888.jpg', 6, {'mode': 'full', 'foot_bias': 0.6}, dict(s=(0.90, 0.97)), 'dissolve 0.60s', 'Closing - profile to the sea (her pick); small BY THE SEA title'),
 ]
 def ease(t): return 0.5 - 0.5 * np.cos(np.pi * np.clip(t, 0, 1))
 shots = []; t = 0.0
