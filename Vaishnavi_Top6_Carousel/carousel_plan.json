@@ -1,0 +1,98 @@
+[
+ {
+  "slide": 1,
+  "file": "01_DSC07967.jpg",
+  "source": "DSC07967.jpg",
+  "source_md5": "8f7368d4b1b586566ac59745c8bc9cd5",
+  "role": "Hero - flower in her hair, glance over the shoulder, warm smile",
+  "crop_px": [
+   0,
+   795,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "none (close-up, no waist in frame)"
+ },
+ {
+  "slide": 2,
+  "file": "02_DSC07958.jpg",
+  "source": "DSC07958.jpg",
+  "source_md5": "61716a10bc97acc997643036511d41be",
+  "role": "Close-up - eyes closed, smelling the frangipani",
+  "crop_px": [
+   0,
+   239,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "none (close-up, no waist in frame)"
+ },
+ {
+  "slide": 3,
+  "file": "03_DSC08127.jpg",
+  "source": "DSC08127.jpg",
+  "source_md5": "e5d51fbe8b3d8fad1983ad6dc6a6c094",
+  "role": "Pink on pink - walking under the bougainvillea wall",
+  "crop_px": [
+   0,
+   1193,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "waist warp 10% of half-width at y=0.68H; side factors R=0.50 L=0.12 (bulge R=-0.059 L=-0.228, bg straight-line score R=0.032 L=0.127); max 25px"
+ },
+ {
+  "slide": 4,
+  "file": "04_DSC07926.jpg",
+  "source": "DSC07926.jpg",
+  "source_md5": "8e1d7b1bd830de444592a4accf1c6641",
+  "role": "The tree-lined avenue - centred, lane markings leading to her",
+  "crop_px": [
+   212,
+   1272,
+   4508,
+   5635
+  ],
+  "master": "4508x5635",
+  "source_px_per_output_px": 4.17,
+  "waist": "waist warp 10% of half-width at y=0.59H; side factors R=0.68 L=0.97 (bulge R=+0.012 L=+0.056, bg straight-line score R=0.009 L=0.002); max 48px"
+ },
+ {
+  "slide": 5,
+  "file": "05_DSC07901.jpg",
+  "source": "DSC07901.jpg",
+  "source_md5": "6284458bd46bcca19c3034b0753eff30",
+  "role": "Calm - eyes closed at the carved wooden door no. 16",
+  "crop_px": [
+   0,
+   795,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "waist warp 10% of half-width at y=0.67H; side factors R=0.94 L=0.84 (bulge R=+0.051 L=+0.037, bg straight-line score R=0.004 L=0.011); max 140px"
+ },
+ {
+  "slide": 6,
+  "file": "06_DSC08249.jpg",
+  "source": "DSC08249.jpg",
+  "source_md5": "73d1109795fc25eecbe8b49cb08ecbd2",
+  "role": "Closing - arms out, dress flaring, bougainvillea",
+  "crop_px": [
+   0,
+   1320,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "waist warp 10% of half-width at y=0.74H; side factors R=0.88 L=1.00 (bulge R=+0.042 L=+0.242, bg straight-line score R=0.020 L=0.026); max 121px"
+ }
+]
