@@ -1,0 +1,35 @@
+{
+ "IMG_2956.JPG": {
+  "tummy": 0,
+  "global_meter": true,
+  "ev": 0.15,
+  "note": "seated, back view: no waist correction; metered on the whole frame (face not visible)"
+ },
+ "IMG_3223.JPG": {
+  "tummy": 0,
+  "note": "seated, small in a wide frame: no waist correction"
+ },
+ "IMG_3039.JPG": {
+  "global_meter": true,
+  "note": "small figure on the dune, back view: global metering",
+  "ev": 0.6
+ },
+ "IMG_2905.JPG": {
+  "global_meter": true,
+  "note": "sandals are the subject, she is out of focus: global metering; she is out of focus in the background, so no waist correction",
+  "tummy": 0
+ },
+ "IMG_2971.JPG": {
+  "global_meter": true,
+  "tummy": 0,
+  "note": "legs/splash detail"
+ },
+ "IMG_2857.JPG": {
+  "ev": -0.4,
+  "note": "small face in bright surf: face metering over-lifts the surf"
+ },
+ "IMG_2866.JPG": {
+  "ev": -0.3,
+  "note": "small face in bright surf: face metering over-lifts the surf"
+ }
+}

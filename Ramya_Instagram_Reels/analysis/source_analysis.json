@@ -1,0 +1,650 @@
+{
+ "beach": {
+  "video": "RAMYA_BEACH_PROJECT/REEL/ramya_by_the_sea_reel.mp4",
+  "specs": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "codec": "h264",
+   "pix_fmt": "yuv420p",
+   "frames": 750,
+   "duration": 25.0,
+   "bitrate_mbps": 9.6,
+   "audio": "aac 48000 Hz, max volume -91.0 dB"
+  },
+  "detected_shots": 14,
+  "exact_repeated_frames": 0,
+  "shots": [
+   {
+    "index": 1,
+    "start_s": 0.0,
+    "dur_s": 1.87,
+    "source_still": "IMG_3535.jpg",
+    "purpose": "Hook - reaching out to the camera, smiling",
+    "mean_luma": 116.4,
+    "sharpness_lapvar": 344.4,
+    "motion_px_per_frame": 2.24
+   },
+   {
+    "index": 2,
+    "start_s": 1.87,
+    "dur_s": 1.27,
+    "source_still": "IMG_3387.jpg",
+    "purpose": "Close - windswept (photographer's edit)",
+    "mean_luma": 99.7,
+    "sharpness_lapvar": 214.7,
+    "motion_px_per_frame": 1.99
+   },
+   {
+    "index": 3,
+    "start_s": 3.13,
+    "dur_s": 1.87,
+    "source_still": "369A1087.jpg",
+    "purpose": "Establishing - arms out to the sea, gentle pull-out",
+    "mean_luma": 160.4,
+    "sharpness_lapvar": 166.6,
+    "motion_px_per_frame": 1.24
+   },
+   {
+    "index": 4,
+    "start_s": 5.0,
+    "dur_s": 1.23,
+    "source_still": "369A1099.jpg",
+    "purpose": "The fishing boat - sunglasses",
+    "mean_luma": 123.7,
+    "sharpness_lapvar": 16.1,
+    "motion_px_per_frame": 1.26
+   },
+   {
+    "index": 5,
+    "start_s": 6.23,
+    "dur_s": 1.27,
+    "source_still": "369A1161.jpg",
+    "purpose": "Cheek to cheek with the baby",
+    "mean_luma": 144.6,
+    "sharpness_lapvar": 158.1,
+    "motion_px_per_frame": 1.72
+   },
+   {
+    "index": 6,
+    "start_s": 7.5,
+    "dur_s": 1.23,
+    "source_still": "369A1155.jpg",
+    "purpose": "On the dune grass with the little one",
+    "mean_luma": 134.9,
+    "sharpness_lapvar": 265.3,
+    "motion_px_per_frame": 3.08
+   },
+   {
+    "index": 7,
+    "start_s": 8.73,
+    "dur_s": 1.27,
+    "source_still": "IMG_3239.jpg",
+    "purpose": "The baby, thumb in mouth",
+    "mean_luma": 146.1,
+    "sharpness_lapvar": 257.9,
+    "motion_px_per_frame": 2.06
+   },
+   {
+    "index": 8,
+    "start_s": 10.0,
+    "dur_s": 1.87,
+    "source_still": "IMG_3244.jpg",
+    "purpose": "Wide - walking the shore with both kids",
+    "mean_luma": 167.9,
+    "sharpness_lapvar": 150.1,
+    "motion_px_per_frame": 2.08
+   },
+   {
+    "index": 9,
+    "start_s": 11.87,
+    "dur_s": 1.27,
+    "source_still": "IMG_3297.jpg",
+    "purpose": "Detail - hands, rings and the floral print",
+    "mean_luma": 104.6,
+    "sharpness_lapvar": 96.0,
+    "motion_px_per_frame": 3.44
+   },
+   {
+    "index": 10,
+    "start_s": 13.13,
+    "dur_s": 1.23,
+    "source_still": "IMG_3367.jpg",
+    "purpose": "Hand in her hair, waves behind",
+    "mean_luma": 117.7,
+    "sharpness_lapvar": 58.9,
+    "motion_px_per_frame": 1.58
+   },
+   {
+    "index": 11,
+    "start_s": 14.37,
+    "dur_s": 1.27,
+    "source_still": "IMG_3420.jpg",
+    "purpose": "Hand in hand through the surf",
+    "mean_luma": 168.6,
+    "sharpness_lapvar": 237.2,
+    "motion_px_per_frame": 1.63
+   },
+   {
+    "index": 12,
+    "start_s": 15.63,
+    "dur_s": 1.23,
+    "source_still": "IMG_3442.jpg",
+    "purpose": "Match: splashing through the waves together",
+    "mean_luma": 163.1,
+    "sharpness_lapvar": 231.0,
+    "motion_px_per_frame": 1.62
+   },
+   {
+    "index": 13,
+    "start_s": 16.87,
+    "dur_s": 3.13,
+    "source_still": "IMG_3503.jpg",
+    "purpose": "The twirl in the shallows",
+    "mean_luma": 89.3,
+    "sharpness_lapvar": 123.8,
+    "motion_px_per_frame": 1.52
+   },
+   {
+    "index": 14,
+    "start_s": 20.0,
+    "dur_s": 5.0,
+    "source_still": "IMG_3569.jpg",
+    "purpose": "Steadying the little one as a wave comes in",
+    "mean_luma": 147.9,
+    "sharpness_lapvar": 130.4,
+    "motion_px_per_frame": 1.14
+   }
+  ],
+  "stills": {
+   "369A1087.jpg": {
+    "size": "3840x5760",
+    "face_found": true,
+    "subject_sharp": 91.3,
+    "mean_luma": 162.4,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "369A1099.jpg": {
+    "size": "3840x5760",
+    "face_found": false,
+    "subject_sharp": 75.4,
+    "mean_luma": 137.9,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "369A1155.jpg": {
+    "size": "3840x5760",
+    "face_found": true,
+    "subject_sharp": 40.5,
+    "mean_luma": 139.3,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "369A1161.jpg": {
+    "size": "3840x5760",
+    "face_found": true,
+    "subject_sharp": 244.5,
+    "mean_luma": 139.6,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3239.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 264.9,
+    "mean_luma": 140.8,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3244.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 66.1,
+    "mean_luma": 170.8,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3297.jpg": {
+    "size": "4000x6000",
+    "face_found": false,
+    "subject_sharp": 847.8,
+    "mean_luma": 114.1,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3354.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 304.6,
+    "mean_luma": 167.6,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3367.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 149.4,
+    "mean_luma": 126.3,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3384.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 714.4,
+    "mean_luma": 88.2,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3387.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 1017.3,
+    "mean_luma": 127.4,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3420.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 386.1,
+    "mean_luma": 170.6,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3442.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 135.7,
+    "mean_luma": 167.0,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3469.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 111.7,
+    "mean_luma": 161.0,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3503.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 88.8,
+    "mean_luma": 164.0,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3517.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 158.9,
+    "mean_luma": 120.1,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3527.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 75.8,
+    "mean_luma": 164.9,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3535.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 617.9,
+    "mean_luma": 134.4,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3561.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 44.0,
+    "mean_luma": 157.2,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3569.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 108.5,
+    "mean_luma": 159.5,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "IMG_3691.jpg": {
+    "size": "4000x6000",
+    "face_found": true,
+    "subject_sharp": 76.9,
+    "mean_luma": 150.0,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   }
+  }
+ },
+ "white_town": {
+  "video": "RAMYA_WHITE_TOWN_PROJECT/REEL/ramya_white_town_reel.mp4",
+  "specs": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "codec": "h264",
+   "pix_fmt": "yuv420p",
+   "frames": 768,
+   "duration": 25.633,
+   "bitrate_mbps": 9.7,
+   "audio": "aac 48000 Hz, max volume -91.0 dB"
+  },
+  "detected_shots": 14,
+  "exact_repeated_frames": 0,
+  "shots": [
+   {
+    "index": 1,
+    "start_s": 0.0,
+    "dur_s": 1.87,
+    "source_still": "DSC07965.jpg",
+    "purpose": "Hook - frangipani branch, red lips, side glance",
+    "mean_luma": 56.2,
+    "sharpness_lapvar": 439.2,
+    "motion_px_per_frame": 2.11
+   },
+   {
+    "index": 2,
+    "start_s": 1.87,
+    "dur_s": 1.27,
+    "source_still": "DSC07979.jpg",
+    "purpose": "Close through the leaves",
+    "mean_luma": 67.6,
+    "sharpness_lapvar": 262.2,
+    "motion_px_per_frame": 1.32
+   },
+   {
+    "index": 3,
+    "start_s": 3.13,
+    "dur_s": 1.87,
+    "source_still": "DSC07913.jpg",
+    "purpose": "Establishing - walking down the tree-lined street, pull-out",
+    "mean_luma": 118.8,
+    "sharpness_lapvar": 402.9,
+    "motion_px_per_frame": 2.36
+   },
+   {
+    "index": 4,
+    "start_s": 5.0,
+    "dur_s": 1.23,
+    "source_still": "DSC07917.jpg",
+    "purpose": "Same street, closer - sunglasses, mid-stride",
+    "mean_luma": 107.4,
+    "sharpness_lapvar": 247.4,
+    "motion_px_per_frame": 1.67
+   },
+   {
+    "index": 5,
+    "start_s": 6.23,
+    "dur_s": 1.27,
+    "source_still": "DSC07897.jpg",
+    "purpose": "The wooden door no. 16",
+    "mean_luma": 103.3,
+    "sharpness_lapvar": 401.3,
+    "motion_px_per_frame": 3.02
+   },
+   {
+    "index": 6,
+    "start_s": 7.5,
+    "dur_s": 1.23,
+    "source_still": "DSC07900.jpg",
+    "purpose": "Match: same door - hand in her hair",
+    "mean_luma": 104.2,
+    "sharpness_lapvar": 393.8,
+    "motion_px_per_frame": 1.85
+   },
+   {
+    "index": 7,
+    "start_s": 8.73,
+    "dur_s": 1.27,
+    "source_still": "DSC07952.jpg",
+    "purpose": "Beside the stone Buddha",
+    "mean_luma": 53.6,
+    "sharpness_lapvar": 646.1,
+    "motion_px_per_frame": 2.41
+   },
+   {
+    "index": 8,
+    "start_s": 10.0,
+    "dur_s": 1.23,
+    "source_still": "DSC07954.jpg",
+    "purpose": "Buddha garden - soft smile",
+    "mean_luma": 65.3,
+    "sharpness_lapvar": 925.6,
+    "motion_px_per_frame": 3.25
+   },
+   {
+    "index": 9,
+    "start_s": 11.23,
+    "dur_s": 1.9,
+    "source_still": "DSC08013.jpg",
+    "purpose": "On the staircase railing",
+    "mean_luma": 96.3,
+    "sharpness_lapvar": 348.7,
+    "motion_px_per_frame": 1.48
+   },
+   {
+    "index": 10,
+    "start_s": 13.13,
+    "dur_s": 1.23,
+    "source_still": "DSC08114.jpg",
+    "purpose": "The yellow wall and potted palms, full length",
+    "mean_luma": 101.6,
+    "sharpness_lapvar": 628.6,
+    "motion_px_per_frame": 3.52
+   },
+   {
+    "index": 11,
+    "start_s": 14.37,
+    "dur_s": 1.27,
+    "source_still": "DSC08118.jpg",
+    "purpose": "Walking the lane past the yellow houses",
+    "mean_luma": 104.9,
+    "sharpness_lapvar": 377.2,
+    "motion_px_per_frame": 3.68
+   },
+   {
+    "index": 12,
+    "start_s": 15.63,
+    "dur_s": 3.1,
+    "source_still": "DSC08223.jpg",
+    "purpose": "Behind the camera - she shoots back",
+    "mean_luma": 60.6,
+    "sharpness_lapvar": 308.4,
+    "motion_px_per_frame": 2.42
+   },
+   {
+    "index": 13,
+    "start_s": 18.73,
+    "dur_s": 1.27,
+    "source_still": "DSC08123.jpg",
+    "purpose": "Eyes closed against the palm",
+    "mean_luma": 105.9,
+    "sharpness_lapvar": 478.1,
+    "motion_px_per_frame": 2.46
+   },
+   {
+    "index": 14,
+    "start_s": 20.0,
+    "dur_s": 5.6,
+    "source_still": "DSC08120.jpg",
+    "purpose": "Climax - the warmest smile, flower in her hair, longest push",
+    "mean_luma": 50.1,
+    "sharpness_lapvar": 667.1,
+    "motion_px_per_frame": 2.2
+   }
+  ],
+  "stills": {
+   "DSC07897.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 835.5,
+    "mean_luma": 99.7,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC07900.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 843.7,
+    "mean_luma": 98.7,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC07913.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 498.9,
+    "mean_luma": 120.0,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC07917.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 343.1,
+    "mean_luma": 111.3,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC07952.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 808.2,
+    "mean_luma": 55.2,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.01
+   },
+   "DSC07954.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 1690.9,
+    "mean_luma": 65.1,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.01
+   },
+   "DSC07965.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 1269.9,
+    "mean_luma": 69.6,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.38
+   },
+   "DSC07976.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 3283.5,
+    "mean_luma": 55.4,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.39
+   },
+   "DSC07979.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 2530.5,
+    "mean_luma": 69.9,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.03
+   },
+   "DSC07981.jpg": {
+    "size": "5304x7952",
+    "face_found": false,
+    "subject_sharp": 1207.7,
+    "mean_luma": 56.7,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.23
+   },
+   "DSC07982.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 1029.0,
+    "mean_luma": 88.7,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08013.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 548.4,
+    "mean_luma": 98.3,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08022.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 943.9,
+    "mean_luma": 122.5,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08114.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 277.2,
+    "mean_luma": 103.3,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08118.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 293.2,
+    "mean_luma": 105.5,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08120.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 573.9,
+    "mean_luma": 84.9,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08123.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 1027.0,
+    "mean_luma": 91.6,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.01
+   },
+   "DSC08223.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 169.4,
+    "mean_luma": 92.6,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.0
+   },
+   "DSC08225.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 2235.9,
+    "mean_luma": 72.8,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.01
+   },
+   "DSC08227.jpg": {
+    "size": "5304x7952",
+    "face_found": true,
+    "subject_sharp": 768.8,
+    "mean_luma": 48.7,
+    "clip_hi_pct": 0.0,
+    "clip_lo_pct": 0.15
+   }
+  }
+ }
+}

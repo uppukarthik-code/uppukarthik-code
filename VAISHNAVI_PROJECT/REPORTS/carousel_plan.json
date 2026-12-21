@@ -1,0 +1,132 @@
+[
+ {
+  "slide": 1,
+  "file": "01_3977.jpg",
+  "source": "IMG_3977.JPG",
+  "role": "Hero portrait - flower, hand at ear, garden",
+  "crop_px": [
+   669,
+   1759,
+   2480,
+   3100
+  ],
+  "source_px_per_output_px": 2.3
+ },
+ {
+  "slide": 2,
+  "file": "02_4029.jpg",
+  "source": "IMG_4029.JPG",
+  "role": "Full length in the garden, grasses in foreground",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 3,
+  "file": "03_3969.jpg",
+  "source": "IMG_3969.JPG",
+  "role": "Close-up - smelling the flowers",
+  "crop_px": [
+   696,
+   1861,
+   2880,
+   3600
+  ],
+  "source_px_per_output_px": 2.67
+ },
+ {
+  "slide": 4,
+  "file": "04_3768.jpg",
+  "source": "IMG_3768.JPG",
+  "role": "Candid cafe moment - glasses, fairy lights (cropped clear of the man behind)",
+  "crop_px": [
+   1450,
+   1650,
+   1800,
+   2250
+  ],
+  "source_px_per_output_px": 1.67
+ },
+ {
+  "slide": 5,
+  "file": "05_3871.jpg",
+  "source": "IMG_3871.JPG",
+  "role": "Detail - rings and bead bracelets on the lamp post",
+  "crop_px": [
+   0,
+   0,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 6,
+  "file": "06_3889.jpg",
+  "source": "IMG_3889.JPG",
+  "role": "Environmental - carved door no. 16",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 7,
+  "file": "07_3790.jpg",
+  "source": "IMG_3790.JPG",
+  "role": "Second strong expression - laugh at the mural",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 8,
+  "file": "08_3882.jpg",
+  "source": "IMG_3882.JPG",
+  "role": "Lamp post and white railings - full length",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 9,
+  "file": "09_4041.jpg",
+  "source": "IMG_4041.JPG",
+  "role": "Hands holding a flower - quiet candid",
+  "crop_px": [
+   116,
+   1206,
+   3120,
+   3900
+  ],
+  "source_px_per_output_px": 2.89
+ },
+ {
+  "slide": 10,
+  "file": "10_4020.jpg",
+  "source": "IMG_4020.JPG",
+  "role": "Closing - eyes closed in the garden",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ }
+]

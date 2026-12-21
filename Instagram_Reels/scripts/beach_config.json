@@ -1,0 +1,219 @@
+{
+ "name": "beach",
+ "project": "VAISHNAVI_BEACH_PRO_PROJECT",
+ "output": "01_Beach_Cinematic_Reel.mp4",
+ "bpm_grid": 80,
+ "seed": 11,
+ "grade": {
+  "exposure": 0.2,
+  "contrast": 8,
+  "highlights": -30,
+  "shadows": 15,
+  "temperature": 3,
+  "tint": 0,
+  "saturation": -8,
+  "vibrance": 8,
+  "fade": 5,
+  "protect": [
+   {
+    "hue": 2,
+    "width": 16,
+    "min": 1.02
+   }
+  ],
+  "mute": [
+   {
+    "hue": 185,
+    "width": 25,
+    "factor": 0.82
+   }
+  ]
+ },
+ "vignette": -5,
+ "grain": {
+  "sigma": 2.6,
+  "size": 2
+ },
+ "film": {},
+ "end": {
+  "hold_s": 0.5
+ },
+ "shots": [
+  {
+   "source": "IMG_3181.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.55
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.93
+    ]
+   },
+   "transition": "open",
+   "purpose": "Hook - striding out of the waves toward camera"
+  },
+  {
+   "source": "IMG_2966.jpg",
+   "beats": 4,
+   "speed": 0.8,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.75,
+    "face_y": 0.32
+   },
+   "move": {
+    "s": [
+     0.98,
+     0.92
+    ],
+    "dx": [
+     0.015,
+     -0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Wind through her curls, eyes closed (0.8x)"
+  },
+  {
+   "source": "IMG_2913.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.22,
+     0.15,
+     0.5625
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     1.07
+    ],
+    "dy": [
+     -0.02,
+     0.06
+    ],
+    "dx": [
+     0.01,
+     -0.01
+    ]
+   },
+   "transition": "match cut",
+   "purpose": "Match cut: hair blowing left -> her walk away, same leftward drift; tilt to the sandals"
+  },
+  {
+   "source": "IMG_2790.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.2,
+     0.3,
+     0.44
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.95
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Standing against the painted fishing boat, direct smile"
+  },
+  {
+   "source": "IMG_2857.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.95,
+     0.95
+    ],
+    "dx": [
+     0.02,
+     -0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Along the shoreline, sandals in hand, looking back"
+  },
+  {
+   "source": "IMG_3139.jpg",
+   "beats": 4,
+   "speed": 0.75,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.45
+   },
+   "move": {
+    "s": [
+     0.85,
+     0.78
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Playful kick through the water, spray (0.75x)"
+  },
+  {
+   "source": "IMG_2989.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.45
+   },
+   "move": {
+    "s": [
+     0.94,
+     1.0
+    ]
+   },
+   "transition": "dissolve 0.50s",
+   "purpose": "Standing against the sea - widest frame, slow pull-out"
+  },
+  {
+   "source": "IMG_3127.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.12,
+     0.1,
+     0.75
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Reaching toward the camera, smiling - pulls the viewer in before the close"
+  },
+  {
+   "source": "IMG_3270.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.75,
+    "face_y": 0.38
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.9
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Closing - her warmest smile, longest push, settles and holds"
+  }
+ ]
+}
