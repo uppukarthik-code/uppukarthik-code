@@ -19,7 +19,7 @@ def lst(d, desc=None):
     return out
 plan = {l['file']: f"Slide {l['slide']}: {l['role']}" for l in json.load(open(os.path.join(P, 'REPORTS', 'carousel_plan.json')))}
 qc = open(os.path.join(P, 'REPORTS', 'qc_report.md')).read().strip().splitlines()[-1]
-L = ['# Vaishnavi — French Colony portrait editorial', '',
+L = ['# Vaishnavi — French Colony portrait editorial', '', '> **Alternate, not final.** The final French Town version is the White Town set built around her favourites, in `VAISHNAVI_WHITE_TOWN_PROJECT/`.', '',
      'Pondicherry, White Town · 20 Dec 2026, 12:04–13:15 IST · Canon EOS R8 + RF 50mm F1.8 STM.', '',
      f'QC: {qc}  (details: `REPORTS/qc_report.md`)', '',
      '## What was done',

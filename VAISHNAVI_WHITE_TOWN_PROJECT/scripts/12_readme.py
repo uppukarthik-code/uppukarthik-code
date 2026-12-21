@@ -19,7 +19,7 @@ def lst(d, desc=None):
     return out
 plan = {l['file']: f"Slide {l['slide']}: {l['role']}" for l in json.load(open(os.path.join(P, 'REPORTS', 'carousel_plan.json')))}
 qc = open(os.path.join(P, 'REPORTS', 'qc_report.md')).read().strip().splitlines()[-1]
-L = ['# Vaishnavi - White Town, her favourites', '',
+L = ['# Vaishnavi - White Town, her favourites', '', '> **FINAL French Town version** (chosen by the client). The set-1 Canon R8 version in `VAISHNAVI_PROJECT/` is kept only as an alternate.', '',
      'Third deliverable set, built around the 15 French Town photos Vaishnavi picked. They come from a second photographer (Sony A7R III + FE 85mm F1.8, Drive folder "Shree white town pic"), not from the set-1 Canon download.', '',
      f'QC: {qc}  (details: `REPORTS/qc_report.md`)', '',
      '## What was done',

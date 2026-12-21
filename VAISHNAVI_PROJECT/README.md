@@ -1,5 +1,7 @@
 # Vaishnavi — French Colony portrait editorial
 
+> **Alternate, not final.** The final French Town version is the White Town set built around her favourites, in `VAISHNAVI_WHITE_TOWN_PROJECT/`.
+
 Pondicherry, White Town · 20 Dec 2026, 12:04–13:15 IST · Canon EOS R8 + RF 50mm F1.8 STM.
 
 QC: **Overall: PASS**  (details: `REPORTS/qc_report.md`)
