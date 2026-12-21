@@ -1,0 +1,247 @@
+{
+ "name": "white_town",
+ "project": "RAMYA_WHITE_TOWN_PROJECT",
+ "output": "02_Ramya_White_Town_Final_4K.mp4",
+ "bpm_grid": 80,
+ "seed": 47,
+ "grade": {
+  "exposure": 0.1,
+  "contrast": -5,
+  "highlights": -25,
+  "shadows": 18,
+  "temperature": 5,
+  "tint": 2,
+  "saturation": -5,
+  "vibrance": 10,
+  "fade": 10,
+  "protect": [
+   {
+    "hue": 335,
+    "width": 30,
+    "min": 1.03
+   },
+   {
+    "hue": 215,
+    "width": 25,
+    "min": 1.0
+   }
+  ],
+  "mute": [
+   {
+    "hue": 100,
+    "width": 50,
+    "factor": 0.84
+   },
+   {
+    "hue": 28,
+    "width": 14,
+    "factor": 0.85
+   }
+  ]
+ },
+ "vignette": -8,
+ "grain": {
+  "sigma": 4.0,
+  "size": 3
+ },
+ "film": {
+  "gate_weave": 0.22,
+  "flicker": 0.004
+ },
+ "end": {
+  "hold_s": 0.8,
+  "fade_s": 0.6,
+  "fade_to": 0.2
+ },
+ "title": {
+  "text": "WHITE TOWN",
+  "font": "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Regular.otf",
+  "size": 46,
+  "tracking": 10,
+  "y": 0.115,
+  "colour": [
+   244,
+   236,
+   220
+  ],
+  "opacity": 0.9,
+  "in_s": 2.2,
+  "sub": {
+   "text": "Pondicherry",
+   "font": "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Italic.otf",
+   "size": 34,
+   "y": 0.148
+  }
+ },
+ "shots": [
+  {
+   "source": "DSC07965.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.1,
+     0.1,
+     0.62
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.92
+    ]
+   },
+   "transition": "open",
+   "purpose": "Hook - pink frangipani at her face"
+  },
+  {
+   "source": "DSC07913.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.9,
+     1.0
+    ]
+   },
+   "transition": "match cut",
+   "purpose": "Match cut: pink blossoms -> the floral print; walking down the tree-lined street"
+  },
+  {
+   "source": "DSC07952.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.9,
+    "face_y": 0.28
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.95
+    ]
+   },
+   "transition": "film dissolve 0.60s",
+   "purpose": "Film dissolve, street -> garden: portrait in the greenery by the stone Buddha"
+  },
+  {
+   "source": "DSC07897.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.97,
+     0.97
+    ],
+    "dx": [
+     -0.02,
+     0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Architectural cut: the wooden door no. 16"
+  },
+  {
+   "source": "DSC08013.jpg",
+   "beats": 4,
+   "speed": 0.8,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.93
+    ]
+   },
+   "transition": "cut",
+   "purpose": "The staircase railing (0.8x)"
+  },
+  {
+   "source": "DSC08120.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.8,
+    "face_y": 0.36
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.92
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Warmest smile, flower in her hair, at the palm"
+  },
+  {
+   "source": "DSC08223.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.9,
+    "face_y": 0.36
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.95
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Character moment - behind the camera, she shoots back"
+  },
+  {
+   "source": "DSC07981.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.85,
+    "face_y": 0.34
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Side-profile close-up, street bokeh"
+  },
+  {
+   "source": "DSC08227.jpg",
+   "beats": 5,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.9,
+     0.97
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Nostalgic ending - at the carved doorway, camera in hand; film hold, fade, WHITE TOWN / Pondicherry"
+  }
+ ],
+ "size": [
+  2160,
+  3840
+ ],
+ "encode": {
+  "codec": "hevc",
+  "preset": "medium",
+  "bitrate": "45M",
+  "maxrate": "60M",
+  "bufsize": "120M",
+  "audio_bitrate": "320k"
+ }
+}
