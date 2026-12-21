@@ -1,0 +1,43 @@
+{
+ "IMG_4029.JPG": {
+  "ev": -0.25,
+  "pink_desat": 0.06,
+  "note": "bright backlit garden; hold dress colour"
+ },
+ "IMG_4033.JPG": {
+  "ev": -0.2,
+  "pink_desat": 0.06,
+  "note": "bright garden; hold dress colour"
+ },
+ "IMG_4015.JPG": {
+  "ev": -0.1,
+  "pink_desat": 0.06
+ },
+ "IMG_4020.JPG": {
+  "ev": -0.1,
+  "pink_desat": 0.06
+ },
+ "IMG_4041.JPG": {
+  "ev": -0.2,
+  "pink_desat": 0.06,
+  "note": "high-key frame; protect dress"
+ },
+ "IMG_3882.JPG": {
+  "ev": -0.2,
+  "note": "bright white wall; protect highlights",
+  "highlights": 0.8
+ },
+ "IMG_3768.JPG": {
+  "temp": -0.01,
+  "note": "mixed fairy-light/daylight; keep warmth from fairy lights"
+ },
+ "IMG_3942.JPG": {
+  "global_meter": true,
+  "ev": 0.15,
+  "note": "shade on street; face partly turned"
+ },
+ "IMG_3925.JPG": {
+  "ev": 0.1,
+  "note": "open shade at carved door"
+ }
+}
