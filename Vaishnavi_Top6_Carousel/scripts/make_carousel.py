@@ -15,13 +15,15 @@ TUMMY = 0.10
 # (frame, role, crop [x0, y0, w] as fractions of width/height/width, waist warp?)
 SLIDES = [
  ('DSC07967', 'Hero - flower in her hair, glance over the shoulder, warm smile', [0.0, 0.10, 1.0], False),
- ('DSC07958', 'Close-up - eyes closed, smelling the frangipani', [0.0, 0.03, 1.0], False),
- ('DSC08127', 'Pink on pink - walking under the bougainvillea wall', [0.0, 0.15, 1.0], True),
- ('DSC07926', 'The tree-lined avenue - centred, lane markings leading to her', [0.04, 0.16, 0.85], True),
- ('DSC07901', 'Calm - eyes closed at the carved wooden door no. 16', [0.0, 0.10, 1.0], True),
- ('DSC08249', 'Closing - arms out, dress flaring, bougainvillea', [0.0, 0.166, 1.0], True),
+ ('DSC08222', 'The yellow colonial facade - full length among the plants', [0.0, 0.13, 1.0], True),
+ ('DSC07984', 'Big laugh, hand in her curls, framed by leaves', [0.10, 0.205, 0.8], True),
+ ('DSC07908', 'Close-up - profile at the carved door, eyes lowered', [0.0, 0.0, 1.0], False),
+ ('DSC08249', 'Arms out, dress flaring, bougainvillea', [0.0, 0.166, 1.0], True),
+ ('DSC07901', 'Closing - eyes closed at the carved wooden door no. 16', [0.0, 0.10, 1.0], True),
 ]
-for d in ('UPLOAD', 'MASTERS', 'NATURAL_NO_RESHAPE'): os.makedirs(os.path.join(P, d), exist_ok=True)
+for d in ('UPLOAD', 'MASTERS', 'NATURAL_NO_RESHAPE'):
+    os.makedirs(os.path.join(P, d), exist_ok=True)
+    for x in os.listdir(os.path.join(P, d)): os.remove(os.path.join(P, d, x))  # rebuild cleanly
 plan = []
 for i, (f, role, (fx, fy, fw), warp) in enumerate(SLIDES, 1):
     path = os.path.join(SRC, f + '.jpg'); md5 = hashlib.md5(open(path, 'rb').read()).hexdigest()
