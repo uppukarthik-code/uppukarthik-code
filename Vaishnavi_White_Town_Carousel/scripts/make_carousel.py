@@ -13,13 +13,12 @@ from crops import finish
 SRC = '/home/user/SOURCE_ROOT/set3/white_town'; P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TUMMY = 0.10
 # (frame, role, crop [x0, y0, w] as fractions of width/height/width, waist warp?)
-SLIDES = [
- ('DSC07967', 'Hero - flower in her hair, glance over the shoulder, warm smile', [0.0, 0.10, 1.0], False),
- ('DSC08222', 'The yellow colonial facade - full length among the plants', [0.0, 0.13, 1.0], True),
- ('DSC07984', 'Big laugh, hand in her curls, framed by leaves', [0.10, 0.205, 0.8], True),
+SLIDES = [  # only locations that are NOT in the French Town Reel (no bougainvillea, avenue, flower close-ups, staircase)
+ ('DSC07984', 'Hero - big laugh, hand in her curls, framed by leaves on the colonial street', [0.10, 0.205, 0.8], True),
+ ('DSC07903', 'Smiling straight at the camera at the carved wooden door no. 16', [0.0, 0.10, 1.0], True),
+ ('DSC08222', 'Full length at the yellow colonial facade among the plants', [0.0, 0.13, 1.0], True),
  ('DSC07908', 'Close-up - profile at the carved door, eyes lowered', [0.0, 0.0, 1.0], False),
- ('DSC08249', 'Arms out, dress flaring, bougainvillea', [0.0, 0.166, 1.0], True),
- ('DSC07901', 'Closing - eyes closed at the carved wooden door no. 16', [0.0, 0.10, 1.0], True),
+ ('DSC07901', 'Closing - eyes closed, soft smile at the carved door', [0.0, 0.10, 1.0], True),
 ]
 for d in ('UPLOAD', 'MASTERS', 'NATURAL_NO_RESHAPE'):
     os.makedirs(os.path.join(P, d), exist_ok=True)
@@ -51,7 +50,7 @@ for i, (f, role, (fx, fy, fw), warp) in enumerate(SLIDES, 1):
 json.dump(plan, open(os.path.join(P, 'carousel_plan.json'), 'w'), indent=1)
 # preview: one row as on a phone
 th = [Image.open(os.path.join(P, 'UPLOAD', p['file'])).resize((360, 450), Image.LANCZOS) for p in plan]
-S = Image.new('RGB', (6 * 370 + 10, 500), (245, 242, 236)); d = ImageDraw.Draw(S)
+S = Image.new('RGB', (len(th) * 370 + 10, 500), (245, 242, 236)); d = ImageDraw.Draw(S)
 fn = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 18)
 for i, t in enumerate(th):
     x = 10 + i * 370; S.paste(t, (x, 10)); d.text((x, 468), f"{i + 1}  {plan[i]['source'][:-4]}", fill=(60, 50, 40), font=fn)
