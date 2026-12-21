@@ -1,0 +1,92 @@
+[
+ {
+  "slide": 1,
+  "file": "01_369A1131.jpg",
+  "source": "set2/jpeg/369A1131.JPG",
+  "source_md5": "5337d90a337889ff6080b6b316ee83f9",
+  "look": "learned photographer grade x0.75",
+  "role": "Hero - sitting in the sand, big laugh, waves behind",
+  "crop_px": [
+   0,
+   288,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 2,
+  "file": "02_369A1123.jpg",
+  "source": "set2/jpeg/369A1123.JPG",
+  "source_md5": "a8f472ea87392c1df74bcd8db73881b3",
+  "look": "learned photographer grade x0.75",
+  "role": "Lifted up, smiling straight into the lens",
+  "crop_px": [
+   0,
+   576,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 3,
+  "file": "03_369A1166.jpg",
+  "source": "set2/jpeg/369A1166.JPG",
+  "source_md5": "6fe3b988ab4810df60da2c0b6c346310",
+  "look": "learned photographer grade x0.75",
+  "role": "Cheek to cheek with Ramya",
+  "crop_px": [
+   0,
+   173,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 4,
+  "file": "04_369A1162.jpg",
+  "source": "set2/jpeg/369A1162.JPG",
+  "source_md5": "72536ae72f8738dd6be2b772949b8f25",
+  "look": "learned photographer grade x0.75",
+  "role": "With Ramya on the green dunes, both smiling",
+  "crop_px": [
+   0,
+   346,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 5,
+  "file": "05_369A1125.jpg",
+  "source": "set2/jpeg/369A1125.JPG",
+  "source_md5": "98ff6859657209cf122eaae5d2ce7bb3",
+  "look": "learned photographer grade x0.75",
+  "role": "Held up high against the sky",
+  "crop_px": [
+   0,
+   461,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 6,
+  "file": "06_IMG_3743.jpg",
+  "source": "set2/jpeg/IMG_3743.JPG",
+  "source_md5": "2114609ac3e044a5b60f31d33e66ee34",
+  "look": "learned photographer grade x1.0",
+  "role": "Closing detail - tiny feet in the foam",
+  "crop_px": [
+   0,
+   480,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ }
+]
