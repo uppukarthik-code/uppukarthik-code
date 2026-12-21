@@ -1,0 +1,62 @@
+[
+ {
+  "slide": 1,
+  "file": "01_DSC08258.jpg",
+  "source": "set3/white_town/DSC08258.jpg",
+  "source_md5": "36d8b3e87583f3d76541d6cf281c4c6b",
+  "look": "photographer's edit as delivered",
+  "role": "Hero - both smiling to camera",
+  "crop_px": [
+   796,
+   2386,
+   4243,
+   5304
+  ],
+  "source_px_per_output_px": 3.93
+ },
+ {
+  "slide": 2,
+  "file": "02_DSC08255.jpg",
+  "source": "set3/white_town/DSC08255.jpg",
+  "source_md5": "b65fe0b94b10cc567164d08f25d718b4",
+  "look": "photographer's edit as delivered",
+  "role": "Laughing at each other",
+  "crop_px": [
+   2107,
+   0,
+   4242,
+   5302
+  ],
+  "source_px_per_output_px": 3.93
+ },
+ {
+  "slide": 3,
+  "file": "03_DSC08252.jpg",
+  "source": "set3/white_town/DSC08252.jpg",
+  "source_md5": "754e5b742288925e1185d57cb47224d4",
+  "look": "photographer's edit as delivered",
+  "role": "Smiling at each other",
+  "crop_px": [
+   371,
+   1749,
+   4774,
+   5968
+  ],
+  "source_px_per_output_px": 4.42
+ },
+ {
+  "slide": 4,
+  "file": "04_DSC08256.jpg",
+  "source": "set3/white_town/DSC08256.jpg",
+  "source_md5": "6701b3e5d5689b21d93d28988d3d2ea7",
+  "look": "photographer's edit as delivered",
+  "role": "Sharing a laugh, closing",
+  "crop_px": [
+   2107,
+   0,
+   4242,
+   5302
+  ],
+  "source_px_per_output_px": 3.93
+ }
+]
