@@ -16,7 +16,7 @@ Each reel has its own pulse:
 
 | Time (s) | Beat | Transition | Into |
 |---|---|---|---|
-| 0.00 | 1 | open | Striding out of the surf (hook) |
+| 0.00 | 1 | open | Looking back over her shoulder (hook) |
 | 2.00 | 4 | cut | Wind through her curls (0.8x) |
 | 4.67 | 8 | **match cut** | Walking away, looking back |
 | 6.67 | 11 | cut | Portrait at the fishing boat |
@@ -53,7 +53,7 @@ Each reel has its own pulse:
 | 4.17 | 6 | cut | Walking down the tree-lined street |
 | 6.67–7.17 | 9 | dissolve 0.5 s | Garden wall, hand in her curls |
 | 8.33 | 11 | cut | Flower in her hair, smiling to camera |
-| 10.00 | 13 | cut | Down the steps (0.8x) |
+| 10.00 | 13 | cut | On the steps, facing the camera |
 | 12.50 | 16 | cut | Close over-the-shoulder look, flower in her hair |
 | 14.17 | 18 | cut | At the white wall |
 | 16.67 | 21 | cut | **Flower in her hair, the warmest smile** |

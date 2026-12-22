@@ -7,7 +7,7 @@
  "shots": [
   {
    "shot": 1,
-   "source": "IMG_3181.jpg",
+   "source": "IMG_3082.jpg",
    "start_s": 0.0,
    "dur_s": 2.0,
    "beats": 3,
@@ -16,8 +16,8 @@
    "scale": "1.000->0.930",
    "transition_in": "open",
    "trim_ev": 0.2,
-   "subject_luma_before_trim": 0.312,
-   "purpose": "Hook - striding out of the surf toward the camera"
+   "subject_luma_before_trim": 0.323,
+   "purpose": "Hook - looking back over her shoulder, wind in her curls, smiling (replaced IMG_3181 at the client's request; colour original, as the photographer's edit is black and white)"
   },
   {
    "shot": 2,

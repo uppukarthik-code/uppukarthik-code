@@ -8,13 +8,15 @@
 - It ends on her smile: held, then a slow fade down to 20 %. Never fully black, so it loops cleanly.
 
 **Final duration:** 22.00 s, 660 frames, 10 shots.
+
+**Client revision:** shot 1 (IMG_3181, she disliked the laugh) was replaced with IMG_3082, looking over her shoulder. The photographer delivered IMG_3082 only in black and white, so the colour camera original is used: upright, the beach grade, then a global colour match toward the neighbouring photographer edit IMG_2966 (`VAISHNAVI_BEACH_PRO_PROJECT/scripts/13_colour_from_original.py`). Tone and colour only; nothing reshaped.
 **Rebuild:** `python3 scripts/render_reel.py scripts/beach_config.json`.
 
 ## Timeline (90 BPM grid, 1 beat = 0.667 s)
 
 | # | In (s) | Dur (s) | Beats | Still | Content | Speed | Camera move (scale) | Transition in | Exposure trim |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.00 | 2.00 | 3 | IMG_3181 | Hook: striding out of the surf | 1.0 | 1.00 → 0.93 push | open | +0.20 EV |
+| 1 | 0.00 | 2.00 | 3 | IMG_3082 | Hook: looking back over her shoulder, wind in her curls (replaced IMG_3181) | 1.0 | 1.00 → 0.93 push, slight drift | open | +0.20 EV |
 | 2 | 2.00 | 2.67 | 4 | IMG_2966 | Wind through her curls | **0.8x** | 0.98 → 0.93, left drift | cut | −0.20 EV |
 | 3 | 4.67 | 2.00 | 3 | IMG_2913 | Walking away, looking back; tilt to the sandals | 1.0 | 1.00 → 1.07 pull, tilt | **match cut** (leftward drift) | −0.12 EV |
 | 4 | 6.67 | 2.00 | 3 | IMG_2790 | At the painted fishing boat | 1.0 | 1.00 → 0.95 | cut | −0.20 EV |

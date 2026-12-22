@@ -175,9 +175,8 @@
    "purpose": "Flower in her hair, smiling straight to camera (replaces the bracelets-on-the-railing detail at the client's request)"
   },
   {
-   "source": "DSC08048.jpg",
+   "source": "DSC08054.jpg",
    "beats": 3,
-   "speed": 0.8,
    "crop": {
     "mode": "full",
     "foot_bias": 0.6
@@ -189,7 +188,7 @@
     ]
    },
    "transition": "cut",
-   "purpose": "Down the steps, dress in motion (0.8x)"
+   "purpose": "On the steps, facing the camera (replaced DSC08048 at the client's request: the top of her head showed as she looked down)"
   },
   {
    "source": "DSC07974.jpg",
@@ -262,5 +261,5 @@
    "purpose": "Ending - walking past the bougainvillea; short hold, then fade to cream (shortened from 4 beats at the client's request)"
   }
  ],
- "lips": true
+ "lips": false
 }

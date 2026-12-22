@@ -41,7 +41,7 @@ Nothing in the source folders was modified.
 
 | Role | Still | Why | Dropped alternatives |
 |---|---|---|---|
-| Hook | IMG_3181 | Striding out of the surf toward the camera: motion in frame one | IMG_2866 (kept later, as the laugh) |
+| Hook | IMG_3082 | Looking back over her shoulder, wind in her curls, smiling. Replaced IMG_3181 at the client's request (she disliked the laugh); colour original, since the photographer's edit is black and white | IMG_3181: dropped |
 | Texture | IMG_2966 | Wind through her curls, eyes closed, at 0.8x | IMG_2845: sunglasses, and a seated pose (her preference) |
 | Match cut | IMG_2913 | The hair blows left, then she walks away left, looking back | — |
 | Place | IMG_2790 | Standing at the painted boat, direct smile. Replaces the seated IMG_2834, which she doesn't want used | IMG_2834 (her request) |
@@ -63,7 +63,7 @@ Nothing in the source folders was modified.
 | Place | DSC07926 | Walking the tree-lined street | DSC07933: same street |
 | Dissolve | DSC08138 | Street dissolves into the garden wall, hand in her curls | — |
 | Portrait | DSC07967 | Flower in her hair, smiling straight to camera. Replaced the bracelets-on-the-railing detail (DSC08038), which she did not like | DSC08038: hand-only detail, dropped |
-| Motion | DSC08048 | Down the steps, dress in motion, at 0.8x (sharpness 1272) | DSC08054: a similar step; DSC08076: railing |
+| Steps | DSC08054 | On the steps, facing the camera, head up. Replaced DSC08048 at the client's request: looking down, the top of her head showed | DSC08048: dropped; DSC08076: railing |
 | Close-up | DSC07974 | Close over-the-shoulder look, flower in her hair. Added at the client's request (one of her favourites) | — |
 | Portrait | DSC07989 | Hand on her head at the white wall (sharpness 1408) | — |
 | High point | DSC07970 | Flower in her hair, the warmest smile | DSC07966: same moment, less open smile |

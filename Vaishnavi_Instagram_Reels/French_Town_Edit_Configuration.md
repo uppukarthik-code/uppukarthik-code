@@ -11,7 +11,7 @@ It shares no look with Ramya's White Town reel (1990s postcard: heavy grain, gat
 
 **Final duration:** 20.83 s, 625 frames, 10 shots.
 
-**Client revisions:** the bracelets-on-the-railing detail (DSC08038) was replaced with DSC07967; DSC07974 (close over-the-shoulder look, one of her favourites) was added; the ending walk was shortened from 3.33 s to 1.67 s; and the lipstick is toned from bright red toward the terracotta shade she wore (`scripts/lips.py`, see below).
+**Client revisions:** the bracelets-on-the-railing detail (DSC08038) was replaced with DSC07967; DSC07974 (close over-the-shoulder look, one of her favourites) was added; the ending walk was shortened from 3.33 s to 1.67 s; shot 6 DSC08048 (looking down the steps, the top of her head showed) was replaced with DSC08054. A lipstick toning pass was tried and then removed at the client's request: the lipstick keeps its original shade.
 **Rebuild:** `python3 scripts/render_reel.py scripts/french_town_config.json`.
 
 ## Timeline (72 BPM grid, 1 beat = 0.833 s)
@@ -23,7 +23,7 @@ It shares no look with Ramya's White Town reel (1990s postcard: heavy grain, gat
 | 3 | 4.17 | 2.50 | 3 | DSC07926 | Walking the tree-lined street | 1.0 | 0.92 → 1.00 pull-out | cut | −0.17 EV |
 | 4 | 6.67 | 1.67 | 2 | DSC08138 | Garden wall, hand in her curls | 1.0 | lateral drift at 0.97 | **dissolve 0.50 s** (street → garden) | +0.20 EV |
 | 5 | 8.33 | 1.67 | 2 | DSC07967 | Flower in her hair, smiling to camera (replaced the bracelets detail, DSC08038) | 1.0 | 1.00 → 0.95, drift | cut | +0.16 EV |
-| 6 | 10.00 | 2.50 | 3 | DSC08048 | Down the steps, dress in motion | **0.8x** | 1.00 → 0.95 | cut | +0.03 EV |
+| 6 | 10.00 | 2.50 | 3 | DSC08054 | On the steps, facing the camera (replaced DSC08048, where the top of her head showed) | 1.0 | 1.00 → 0.94 | cut | −0.12 EV |
 | 7 | 12.50 | 1.67 | 2 | DSC07974 | Close over-the-shoulder look, flower in her hair (added: one of her favourites) | 1.0 | 1.00 → 0.94 | cut | +0.20 EV |
 | 8 | 14.17 | 2.50 | 3 | DSC07989 | Hand on her head at the white wall | 1.0 | slow vertical drift at 0.97 | cut | −0.20 EV |
 | 9 | 16.67 | 2.50 | 3 | DSC07970 | Flower in her hair, the warmest smile (high point) | 1.0 | 1.00 → 0.90 push | cut | −0.06 EV |
@@ -31,9 +31,9 @@ It shares no look with Ramya's White Town reel (1990s postcard: heavy grain, gat
 
 **Transitions:** 7 clean cuts, 1 match cut and 1 soft dissolve. No film dissolve or film hold; those are Ramya's postcard language. Every cut is on a whole beat (QC-verified).
 
-## Lipstick (client request)
+## Lipstick
 
-"The lipstick shade should be a little less prominent. It was terra cota shade." `scripts/lips.py` runs on each source before the grade (`"lips": true` in the config). Inside the lower half of the detected face box (detection only, no identity), pixels of the lipstick's saturated red are shifted 13° toward orange, saturation ×0.72, value ×0.86, under a soft feathered mask. Teeth, skin, the pink dress and the flowers fall outside the mask, and nothing is moved or reshaped. Shot 1 (no face box: profile behind the flowers) is left as delivered. Checked at 100 % on the 4K frames of shots 5, 7 and 9.
+Kept exactly as photographed. A toning pass toward terracotta (`scripts/lips.py`) was tried in one revision, then turned off at the client's request ("let lipstick retain its original shade"). The config has `"lips": false`, and the script is kept only so that revision can be reproduced.
 
 ## Grade: an individual profile
 

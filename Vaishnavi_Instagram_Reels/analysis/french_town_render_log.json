@@ -3,7 +3,7 @@
  "output": "02_Vaishnavi_Pink_Bougainvillea_French_Town_4K.mp4",
  "total_s": 20.833,
  "frames": 625,
- "reel_median_subject_luma": 0.33,
+ "reel_median_subject_luma": 0.338,
  "shots": [
   {
    "shot": 1,
@@ -29,8 +29,8 @@
    "speed": 0.85,
    "scale": "1.000->0.949",
    "transition_in": "match cut",
-   "trim_ev": 0.086,
-   "subject_luma_before_trim": 0.313,
+   "trim_ev": 0.126,
+   "subject_luma_before_trim": 0.312,
    "purpose": "Match cut, pink flowers -> the pink dress swinging under the bougainvillea (0.85x)"
   },
   {
@@ -43,7 +43,7 @@
    "speed": 1.0,
    "scale": "0.920->1.000",
    "transition_in": "cut",
-   "trim_ev": -0.169,
+   "trim_ev": -0.13,
    "subject_luma_before_trim": 0.367,
    "purpose": "Walking down the tree-lined street"
   },
@@ -71,23 +71,23 @@
    "speed": 1.0,
    "scale": "1.000->0.950",
    "transition_in": "cut",
-   "trim_ev": 0.155,
-   "subject_luma_before_trim": 0.299,
+   "trim_ev": 0.198,
+   "subject_luma_before_trim": 0.298,
    "purpose": "Flower in her hair, smiling straight to camera (replaces the bracelets-on-the-railing detail at the client's request)"
   },
   {
    "shot": 6,
-   "source": "DSC08048.jpg",
+   "source": "DSC08054.jpg",
    "start_s": 10.0,
    "dur_s": 2.5,
    "beats": 3,
    "cut_on_beat": 13,
-   "speed": 0.8,
-   "scale": "1.000->0.952",
+   "speed": 1.0,
+   "scale": "1.000->0.940",
    "transition_in": "cut",
-   "trim_ev": 0.025,
-   "subject_luma_before_trim": 0.325,
-   "purpose": "Down the steps, dress in motion (0.8x)"
+   "trim_ev": -0.119,
+   "subject_luma_before_trim": 0.364,
+   "purpose": "On the steps, facing the camera (replaced DSC08048 at the client's request: the top of her head showed as she looked down)"
   },
   {
    "shot": 7,
@@ -114,7 +114,7 @@
    "scale": "0.970->0.970",
    "transition_in": "cut",
    "trim_ev": -0.2,
-   "subject_luma_before_trim": 0.445,
+   "subject_luma_before_trim": 0.443,
    "purpose": "Hand on her head at the white wall"
   },
   {
@@ -127,8 +127,8 @@
    "speed": 1.0,
    "scale": "1.000->0.900",
    "transition_in": "cut",
-   "trim_ev": -0.059,
-   "subject_luma_before_trim": 0.342,
+   "trim_ev": -0.015,
+   "subject_luma_before_trim": 0.341,
    "purpose": "Flower in her hair, warmest smile - the high point"
   },
   {
@@ -141,7 +141,7 @@
    "speed": 1.0,
    "scale": "0.920->0.980",
    "transition_in": "cut",
-   "trim_ev": -0.024,
+   "trim_ev": 0.015,
    "subject_luma_before_trim": 0.335,
    "purpose": "Ending - walking past the bougainvillea; short hold, then fade to cream (shortened from 4 beats at the client's request)"
   }

@@ -66,20 +66,25 @@
  },
  "shots": [
   {
-   "source": "IMG_3181.jpg",
+   "source": "IMG_3082.jpg",
    "beats": 3,
    "crop": {
-    "mode": "full",
-    "foot_bias": 0.55
+    "mode": "portrait",
+    "zoom": 0.8,
+    "face_y": 0.36
    },
    "move": {
     "s": [
      1.0,
      0.93
+    ],
+    "dx": [
+     -0.015,
+     0.015
     ]
    },
    "transition": "open",
-   "purpose": "Hook - striding out of the surf toward the camera"
+   "purpose": "Hook - looking back over her shoulder, wind in her curls, smiling (replaced IMG_3181 at the client's request; colour original, as the photographer's edit is black and white)"
   },
   {
    "source": "IMG_2966.jpg",
