@@ -28,21 +28,21 @@
 - [x] **PASS** 30 fps, constant (30/1, avg 30/1)
 - [x] **PASS** H.265/HEVC Main 10, yuv420p10le, tag hvc1
 - [x] **PASS** Rec.709 tags (bt709/bt709/bt709)
-- [x] **PASS** Video bitrate 45.1 Mbps (35-60)
+- [x] **PASS** Video bitrate 45.3 Mbps (35-60)
 - [x] **PASS** Audio aac 48000 Hz, 2 ch (silent placeholder)
 - Note: the AAC encoder is set to 320 kbps, but digital silence encodes to 2.3 kbps measured; the song laid in later is encoded at 320 kbps (see Music_Cue_Sheet.md).
-- [x] **PASS** No bitrate starvation: every 1-s window >= 20 Mbps (min 39.3, max 53.2 Mbps)
+- [x] **PASS** No bitrate starvation: every 1-s window >= 20 Mbps (min 39.3, max 53.4 Mbps)
 - [x] **PASS** Audio length 20.82 s matches video 20.83 s
 - [x] **PASS** Fast start (moov before mdat: ftyp moov free mdat)
 - [x] **PASS** Duration 20.83 s (target 19-23 s)
 - [x] **PASS** No black frames (blackdetect >= 0.1 s)
 - [x] **PASS** No frozen sections (freezedetect >= 0.5 s)
 - [x] **PASS** No exact repeated frames (625 frames)
-- [x] **PASS** Hard cuts land exactly on the planned beat frames (7 cuts)
+- [x] **PASS** Hard cuts land exactly on the planned beat frames (8 cuts)
 - [x] **PASS** dissolve 0.50s into shot 4 is gradual (max frame change 3.5 vs cut threshold 10.0)
 - [x] **PASS** Eyes and nose fully inside the frame (62 sampled frames, every 1/3 s)
 - Note: an ear keypoint touches the frame edge in ['DSC07962.jpg'] (hair / the photographer's own framing at the photo edge; eyes, nose and mouth are inside).
 - [x] **PASS** Eyes clear of Instagram top bar / caption area / side buttons
-- [x] **PASS** Skin tone consistent across the 2 shots with a face large enough to sample (hue 22-24 deg, saturation 49-58%) — 7989: 24 deg/49%, 7970: 22 deg/58%
+- [x] **PASS** Skin tone consistent across the 4 shots with a face large enough to sample (hue 20-24 deg, saturation 49-58%) — 7967: 22 deg/56%, 7974: 20 deg/58%, 7989: 24 deg/49%, 7970: 22 deg/58%
 
 **Overall: PASS**

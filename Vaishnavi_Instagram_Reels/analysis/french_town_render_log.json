@@ -3,7 +3,7 @@
  "output": "02_Vaishnavi_Pink_Bougainvillea_French_Town_4K.mp4",
  "total_s": 20.833,
  "frames": 625,
- "reel_median_subject_luma": 0.341,
+ "reel_median_subject_luma": 0.33,
  "shots": [
   {
    "shot": 1,
@@ -29,8 +29,8 @@
    "speed": 0.85,
    "scale": "1.000->0.949",
    "transition_in": "match cut",
-   "trim_ev": 0.141,
-   "subject_luma_before_trim": 0.312,
+   "trim_ev": 0.086,
+   "subject_luma_before_trim": 0.313,
    "purpose": "Match cut, pink flowers -> the pink dress swinging under the bougainvillea (0.85x)"
   },
   {
@@ -43,7 +43,7 @@
    "speed": 1.0,
    "scale": "0.920->1.000",
    "transition_in": "cut",
-   "trim_ev": -0.115,
+   "trim_ev": -0.169,
    "subject_luma_before_trim": 0.367,
    "purpose": "Walking down the tree-lined street"
   },
@@ -63,7 +63,7 @@
   },
   {
    "shot": 5,
-   "source": "DSC08038.jpg",
+   "source": "DSC07967.jpg",
    "start_s": 8.333,
    "dur_s": 1.667,
    "beats": 2,
@@ -71,9 +71,9 @@
    "speed": 1.0,
    "scale": "1.000->0.950",
    "transition_in": "cut",
-   "trim_ev": -0.134,
-   "subject_luma_before_trim": 0.371,
-   "purpose": "Detail - bracelets and rings on the railing"
+   "trim_ev": 0.155,
+   "subject_luma_before_trim": 0.299,
+   "purpose": "Flower in her hair, smiling straight to camera (replaces the bracelets-on-the-railing detail at the client's request)"
   },
   {
    "shot": 6,
@@ -85,51 +85,65 @@
    "speed": 0.8,
    "scale": "1.000->0.952",
    "transition_in": "cut",
-   "trim_ev": 0.08,
-   "subject_luma_before_trim": 0.324,
+   "trim_ev": 0.025,
+   "subject_luma_before_trim": 0.325,
    "purpose": "Down the steps, dress in motion (0.8x)"
   },
   {
    "shot": 7,
-   "source": "DSC07989.jpg",
+   "source": "DSC07974.jpg",
    "start_s": 12.5,
+   "dur_s": 1.667,
+   "beats": 2,
+   "cut_on_beat": 16,
+   "speed": 1.0,
+   "scale": "1.000->0.940",
+   "transition_in": "cut",
+   "trim_ev": 0.2,
+   "subject_luma_before_trim": 0.247,
+   "purpose": "Close over-the-shoulder look, flower in her hair (added at the client's request: one of her favourites)"
+  },
+  {
+   "shot": 8,
+   "source": "DSC07989.jpg",
+   "start_s": 14.167,
    "dur_s": 2.5,
    "beats": 3,
-   "cut_on_beat": 16,
+   "cut_on_beat": 18,
    "speed": 1.0,
    "scale": "0.970->0.970",
    "transition_in": "cut",
    "trim_ev": -0.2,
-   "subject_luma_before_trim": 0.443,
+   "subject_luma_before_trim": 0.445,
    "purpose": "Hand on her head at the white wall"
   },
   {
-   "shot": 8,
+   "shot": 9,
    "source": "DSC07970.jpg",
-   "start_s": 15.0,
+   "start_s": 16.667,
    "dur_s": 2.5,
    "beats": 3,
-   "cut_on_beat": 19,
+   "cut_on_beat": 21,
    "speed": 1.0,
    "scale": "1.000->0.900",
    "transition_in": "cut",
-   "trim_ev": 0.0,
-   "subject_luma_before_trim": 0.341,
+   "trim_ev": -0.059,
+   "subject_luma_before_trim": 0.342,
    "purpose": "Flower in her hair, warmest smile - the high point"
   },
   {
-   "shot": 9,
+   "shot": 10,
    "source": "DSC08126.jpg",
-   "start_s": 17.5,
-   "dur_s": 3.333,
-   "beats": 4,
-   "cut_on_beat": 22,
+   "start_s": 19.167,
+   "dur_s": 1.667,
+   "beats": 2,
+   "cut_on_beat": 24,
    "speed": 1.0,
    "scale": "0.920->0.980",
    "transition_in": "cut",
-   "trim_ev": 0.029,
+   "trim_ev": -0.024,
    "subject_luma_before_trim": 0.335,
-   "purpose": "Ending - walking past the bougainvillea; hold, then fade to cream"
+   "purpose": "Ending - walking past the bougainvillea; short hold, then fade to cream (shortened from 4 beats at the client's request)"
   }
  ]
 }

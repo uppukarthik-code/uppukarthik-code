@@ -54,16 +54,17 @@ Nothing in the source folders was modified.
 
 **Not used:** IMG_2834 (her request), 2845, 2888, 2956 (back view), 3031, 3167.
 
-## 4. French Town: selection (9 shots)
+## 4. French Town: selection (10 shots)
 
 | Role | Still | Why | Dropped alternatives |
 |---|---|---|---|
-| Hook | DSC07962 | Frangipani at her face | DSC07974: dark (mean luma 52) |
+| Hook | DSC07962 | Frangipani at her face | DSC07974: dark (mean luma 52); later added as shot 7 |
 | Match cut | DSC08160 | Pink flowers become the pink dress swinging under the bougainvillea, at 0.85x | DSC08171: the same wall again |
 | Place | DSC07926 | Walking the tree-lined street | DSC07933: same street |
 | Dissolve | DSC08138 | Street dissolves into the garden wall, hand in her curls | — |
-| Detail | DSC08038 | Bracelets and rings on the railing | — |
+| Portrait | DSC07967 | Flower in her hair, smiling straight to camera. Replaced the bracelets-on-the-railing detail (DSC08038), which she did not like | DSC08038: hand-only detail, dropped |
 | Motion | DSC08048 | Down the steps, dress in motion, at 0.8x (sharpness 1272) | DSC08054: a similar step; DSC08076: railing |
+| Close-up | DSC07974 | Close over-the-shoulder look, flower in her hair. Added at the client's request (one of her favourites) | — |
 | Portrait | DSC07989 | Hand on her head at the white wall (sharpness 1408) | — |
 | High point | DSC07970 | Flower in her hair, the warmest smile | DSC07966: same moment, less open smile |
 | Ending | DSC08126 | Walking past the bougainvillea, then a fade to cream | — |

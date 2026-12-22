@@ -52,17 +52,18 @@ Each reel has its own pulse:
 | 1.67 | 3 | **match cut** | Pink flowers to the pink dress swinging (0.85x) |
 | 4.17 | 6 | cut | Walking down the tree-lined street |
 | 6.67–7.17 | 9 | dissolve 0.5 s | Garden wall, hand in her curls |
-| 8.33 | 11 | cut | Bracelets on the railing |
+| 8.33 | 11 | cut | Flower in her hair, smiling to camera |
 | 10.00 | 13 | cut | Down the steps (0.8x) |
-| 12.50 | 16 | cut | At the white wall |
-| 15.00 | 19 | cut | **Flower in her hair, the warmest smile** |
-| 17.50 | 22 | cut | Walking past the bougainvillea |
-| 19.83–20.83 | — | hold (from 20.03) + fade | Fade into a 75 % cream wash |
+| 12.50 | 16 | cut | Close over-the-shoulder look, flower in her hair |
+| 14.17 | 18 | cut | At the white wall |
+| 16.67 | 21 | cut | **Flower in her hair, the warmest smile** |
+| 19.17 | 24 | cut | Walking past the bougainvillea (short ending) |
+| 20.13–20.83 | — | hold (from 20.53) + fade | Fade into a 75 % cream wash |
 
 **Best song: "Mizhiyil Ninnum" (*Mayaanadhi*, Malayalam; music by Rex Vijayan).** It's dreamy and unhurried, and it matches the soft pastel bloom of this edit.
 - **Section:** start at the opening phrase. The voice should be present by the 1.67 s match cut.
-- **High point:** the most open phrase should land at **15.0 s** (the flower-in-hair smile).
-- **Ending:** let a line end on the cream fade, which starts at 19.8 s.
+- **High point:** the most open phrase should land at **16.67 s** (the flower-in-hair smile).
+- **Ending:** let a line end on the cream fade, which starts at 20.1 s.
 
 **Alternatives:**
 1. **"Alag Aasmaan" (Anuv Jain, Hindi indie):** gentle, acoustic, conversational. Start at the first verse.
@@ -84,4 +85,4 @@ ffmpeg -i 01_Vaishnavi_Wind_and_Red_Beach_4K.mp4 -i song_section.wav -map 0:v -m
   -af "afade=t=in:d=0.3,afade=t=out:st=21.0:d=1.0" -c:a aac -b:a 320k -ar 48000 -shortest -movflags +faststart out.mp4
 ```
 
-For the French Town reel, use `st=19.8`. Use only audio you have the rights to.
+For the French Town reel, use `st=20.1:d=0.7`. Use only audio you have the rights to.

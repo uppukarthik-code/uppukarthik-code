@@ -5,7 +5,7 @@ Grade per scripts/grade.py on the pre-scaled source; vignette, grain and (option
 Usage: python3 render_reel.py config.json"""
 import os, sys, json, subprocess, importlib.util, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
-sys.path.insert(0, os.path.dirname(__file__)); from grade import grade
+sys.path.insert(0, os.path.dirname(__file__)); from grade import grade; from lips import soften_lips
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ROOT = os.path.dirname(R)
 C = json.load(open(sys.argv[1])); FPS = 30; OW, OH = C.get('size', [1080, 1920]); BEAT = 60 / C['bpm_grid']
 U = OW / 1080  # all pixel-sized settings in the configs (title size, tracking, grain size, gate weave, shadow blur) are written for 1080 wide and scale with U
@@ -31,6 +31,8 @@ for s in shots:
     s['dx_eff'] = [v * sp for v in mv.get('dx', (0, 0))]; s['dy_eff'] = [v * sp for v in mv.get('dy', (0, 0))]
     k = min((OW * 1.5) / (box[2] * min(s0, s1)), 1.0)
     src = np.asarray(im.convert('RGB').resize((int(W * k), int(H * k)), Image.LANCZOS)).astype(np.float32) / 255
+    if C.get('lips'):  # client request: lipstick toned down toward terracotta (scripts/lips.py); face/person box scaled to this resolution
+        bb, fc = cm.subject(s['source'], W, H); src, s['_lip_px'] = soften_lips(src, [v * k for v in fc] if fc else None, [v * k for v in bb])
     base = grade(src, G); s['_luma0'] = subject_luma(base, s['source'], W, H, k)
     prep[s['i']] = (src, [v * k for v in box], (W, H, k))
 lum = np.array([s['_luma0'] for s in shots]); target = float(np.median(lum))

@@ -70,8 +70,8 @@
  },
  "film": {},
  "end": {
-  "hold_s": 0.8,
-  "fade_s": 1.0,
+  "hold_s": 0.3,
+  "fade_s": 0.7,
   "fade_to": 0.25,
   "fade_colour": [
    246,
@@ -154,15 +154,12 @@
    "purpose": "Soft dissolve, street -> garden wall: hand in her curls"
   },
   {
-   "source": "DSC08038.jpg",
+   "source": "DSC07967.jpg",
    "beats": 2,
    "crop": {
-    "mode": "manual",
-    "box": [
-     0.0,
-     0.1,
-     0.75
-    ]
+    "mode": "portrait",
+    "zoom": 0.8,
+    "face_y": 0.38
    },
    "move": {
     "s": [
@@ -175,7 +172,7 @@
     ]
    },
    "transition": "cut",
-   "purpose": "Detail - bracelets and rings on the railing"
+   "purpose": "Flower in her hair, smiling straight to camera (replaces the bracelets-on-the-railing detail at the client's request)"
   },
   {
    "source": "DSC08048.jpg",
@@ -193,6 +190,23 @@
    },
    "transition": "cut",
    "purpose": "Down the steps, dress in motion (0.8x)"
+  },
+  {
+   "source": "DSC07974.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.85,
+    "face_y": 0.4
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Close over-the-shoulder look, flower in her hair (added at the client's request: one of her favourites)"
   },
   {
    "source": "DSC07989.jpg",
@@ -233,7 +247,7 @@
   },
   {
    "source": "DSC08126.jpg",
-   "beats": 4,
+   "beats": 2,
    "crop": {
     "mode": "full",
     "foot_bias": 0.6
@@ -245,7 +259,8 @@
     ]
    },
    "transition": "cut",
-   "purpose": "Ending - walking past the bougainvillea; hold, then fade to cream"
+   "purpose": "Ending - walking past the bougainvillea; short hold, then fade to cream (shortened from 4 beats at the client's request)"
   }
- ]
+ ],
+ "lips": true
 }
