@@ -1,0 +1,82 @@
+[
+ {
+  "slide": 1,
+  "file": "01_369A1213.jpg",
+  "source": "set2/jpeg/369A1213.JPG",
+  "source_md5": "06a40d082a49c1584d8206f67a165ea9",
+  "look": "learned photographer grade x0.75",
+  "role": "Hero - his arms around her, both smiling to camera",
+  "crop_px": [
+   0,
+   0,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56,
+  "waist_vaishnavi": "left person: 10% of half-width at y=0.80H, x=0.44W; right side x1.00 left side x1.00 (gap to other person R=3840px L=3840px, need 832px; straight-line R=0.007 L=0.002); max 128px"
+ },
+ {
+  "slide": 2,
+  "file": "02_IMG_3597.jpg",
+  "source": "set2/jpeg/IMG_3597.JPG",
+  "source_md5": "07ee8f727935bbe3574d5f6e1859f364",
+  "look": "learned photographer grade x1.0",
+  "role": "\"Follow me\" - she leads him into the waves, laughing",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7,
+  "waist_vaishnavi": "one person detected, single-person tool: waist warp 10% of half-width at y=0.79H; side factors R=0.63 L=0.50 (bulge R=+0.004 L=-0.152, bg straight-line score R=0.002 L=0.009); max 38px"
+ },
+ {
+  "slide": 3,
+  "file": "03_369A1219.jpg",
+  "source": "set2/jpeg/369A1219.JPG",
+  "source_md5": "82a497e1694fac857bfa5dc9a3dedb9a",
+  "look": "learned photographer grade x0.75",
+  "role": "Close together, both smiling",
+  "crop_px": [
+   1699,
+   0,
+   3070,
+   3838
+  ],
+  "source_px_per_output_px": 2.84,
+  "waist_vaishnavi": "none"
+ },
+ {
+  "slide": 4,
+  "file": "04_IMG_3590.jpg",
+  "source": "set2/jpeg/IMG_3590.JPG",
+  "source_md5": "063a9609a63ce999ad857921024d0488",
+  "look": "learned photographer grade x1.0",
+  "role": "The twirl",
+  "crop_px": [
+   600,
+   1800,
+   2800,
+   3500
+  ],
+  "source_px_per_output_px": 2.59,
+  "waist_vaishnavi": "left person: 10% of half-width at y=0.60H, x=0.36W; right side x1.00 left side x1.00 (gap to other person R=674px L=4000px, need 150px; straight-line R=0.004 L=0.002); max 23px"
+ },
+ {
+  "slide": 5,
+  "file": "05_IMG_3610.jpg",
+  "source": "set2/jpeg/IMG_3610.JPG",
+  "source_md5": "9ec4f674a6300037ccacb4ef56f541bd",
+  "look": "learned photographer grade x1.0",
+  "role": "Closing - hand in hand at the sea",
+  "crop_px": [
+   0,
+   900,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7,
+  "waist_vaishnavi": "right person: 10% of half-width at y=0.59H, x=0.63W; right side x1.00 left side x1.00 (gap to other person R=4000px L=4000px, need 273px; straight-line R=0.003 L=0.006); max 41px"
+ }
+]

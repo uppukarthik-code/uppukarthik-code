@@ -81,11 +81,15 @@ def _warp_one(a, mask, other, kp, strength):
     out = cv2.remap(a, src.astype(np.float32), Y, interpolation=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     return out, (f'{strength:.0%} of half-width at y={by / H:.2f}H, x={C[yc] / W:.2f}W; right side x{fac[1]:.2f} left side x{fac[-1]:.2f} '
                  f'(gap to other person R={gap[1]:.0f}px L={gap[-1]:.0f}px, need {need:.0f}px; straight-line R={energy[1]:.3f} L={energy[-1]:.3f}); max {float(kpx.max()) * max(fac.values()):.0f}px')
-def waist_pair(a, strength=0.10):
+def waist_pair(a, strength=0.10, only=None):
+    """only=None: both people; only='left' / 'right': just that person (by position, left to right). If only one person is
+    detected, falls back to the single-person tool for the person in frame."""
     notes = []
-    for idx in range(2):  # re-detect after each warp so the second person is measured on the updated image
+    for idx in ((0, 1) if only is None else ((0,) if only == 'left' else (1,))):  # re-detect after each warp
         people = _detect(a)
-        if len(people) < 2: notes.append('skipped: fewer than two people'); break
+        if len(people) < 2:
+            import sys; sys.path.insert(0, MP + '/scripts'); from waist import waist_warp
+            a, n = waist_warp(a, strength); notes.append('one person detected, single-person tool: ' + n); break
         people.sort(key=lambda p: np.flatnonzero(p[0].any(0)).mean())  # left to right
         mask, kp = people[idx]; other = people[1 - idx][0]
         a, n = _warp_one(a, mask, other, kp, strength); notes.append(('left person: ' if idx == 0 else 'right person: ') + n)
