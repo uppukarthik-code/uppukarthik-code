@@ -1,0 +1,233 @@
+{
+ "name": "french_town",
+ "project": "VAISHNAVI_WHITE_TOWN_PROJECT",
+ "output": "02_French_Town_Vintage_Reel.mp4",
+ "bpm_grid": 80,
+ "seed": 23,
+ "grade": {
+  "exposure": 0.1,
+  "contrast": -5,
+  "highlights": -25,
+  "shadows": 18,
+  "temperature": 5,
+  "tint": 2,
+  "saturation": -5,
+  "vibrance": 10,
+  "fade": 10,
+  "protect": [
+   {
+    "hue": 335,
+    "width": 30,
+    "min": 1.03
+   }
+  ],
+  "mute": [
+   {
+    "hue": 100,
+    "width": 50,
+    "factor": 0.84
+   },
+   {
+    "hue": 40,
+    "width": 10,
+    "factor": 0.93
+   }
+  ]
+ },
+ "vignette": -8,
+ "grain": {
+  "sigma": 4.0,
+  "size": 3
+ },
+ "film": {
+  "gate_weave": 0.22,
+  "flicker": 0.004
+ },
+ "end": {
+  "hold_s": 0.8,
+  "fade_s": 0.6,
+  "fade_to": 0.2
+ },
+ "title": {
+  "text": "Pondichéry",
+  "font": "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Italic.otf",
+  "size": 52,
+  "y": 0.14,
+  "colour": [
+   244,
+   236,
+   220
+  ],
+  "opacity": 0.9,
+  "in_s": 2.0
+ },
+ "shots": [
+  {
+   "source": "DSC07962.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.0,
+     0.05,
+     0.8
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.93
+    ]
+   },
+   "transition": "open",
+   "purpose": "Hook - pink frangipani at her face"
+  },
+  {
+   "source": "DSC07926.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.92,
+     1.0
+    ]
+   },
+   "transition": "match cut",
+   "purpose": "Match cut: pink blossoms -> the pink dress in the same place in frame; walking down the tree-lined street, normal speed"
+  },
+  {
+   "source": "DSC08138.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.97,
+     0.97
+    ],
+    "dx": [
+     -0.02,
+     0.02
+    ]
+   },
+   "transition": "film dissolve 0.60s",
+   "purpose": "Film dissolve, street -> the bougainvillea garden wall"
+  },
+  {
+   "source": "DSC08160.jpg",
+   "beats": 3,
+   "speed": 0.85,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "match cut",
+   "purpose": "Match cut on the same wall: flowers -> the floral dress swinging, full length (0.85x)"
+  },
+  {
+   "source": "DSC08038.jpg",
+   "beats": 2,
+   "crop": {
+    "mode": "manual",
+    "box": [
+     0.0,
+     0.1,
+     0.75
+    ]
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.95
+    ],
+    "dx": [
+     0.02,
+     -0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Insert - bracelets and rings on the wooden railing"
+  },
+  {
+   "source": "DSC08076.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.94
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Leaning back on the staircase railing"
+  },
+  {
+   "source": "DSC07989.jpg",
+   "beats": 3,
+   "speed": 0.8,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.97,
+     0.97
+    ],
+    "dy": [
+     -0.02,
+     0.02
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Standing portrait at the white wall (gentle, 0.8x)"
+  },
+  {
+   "source": "DSC07970.jpg",
+   "beats": 4,
+   "crop": {
+    "mode": "portrait",
+    "zoom": 0.8,
+    "face_y": 0.38
+   },
+   "move": {
+    "s": [
+     1.0,
+     0.9
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Musical highlight - flower in her hair, warmest smile"
+  },
+  {
+   "source": "DSC08126.jpg",
+   "beats": 3,
+   "crop": {
+    "mode": "full",
+    "foot_bias": 0.6
+   },
+   "move": {
+    "s": [
+     0.92,
+     0.98
+    ]
+   },
+   "transition": "cut",
+   "purpose": "Soft ending - walking past the bougainvillea; film hold, fade, small Pondichery caption"
+  }
+ ]
+}

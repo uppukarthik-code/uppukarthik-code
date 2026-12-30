@@ -1,0 +1,98 @@
+[
+ {
+  "slide": 1,
+  "file": "01_IMG_3101.jpg",
+  "source": "IMG_3101.jpg",
+  "source_md5": "c6e10054c8ad1f3ab93d9398b0b2cbf8",
+  "role": "Hero - hand on her head, smiling straight at the camera, wind in her curls",
+  "crop_px": [
+   0,
+   840,
+   4000,
+   5000
+  ],
+  "master": "4000x5000",
+  "source_px_per_output_px": 3.7,
+  "waist": "waist warp 10% of half-width at y=0.84H; side factors R=1.00 L=0.50 (bulge R=+0.130 L=-0.112, bg straight-line score R=0.019 L=0.005); max 107px"
+ },
+ {
+  "slide": 2,
+  "file": "02_IMG_3041.jpg",
+  "source": "IMG_3041.jpg",
+  "source_md5": "b8442561760ed5ec86ed578b67a44bb4",
+  "role": "On the dune grass - twirling, hair flying, laughing",
+  "crop_px": [
+   276,
+   1415,
+   2177,
+   2721
+  ],
+  "master": "2177x2721",
+  "source_px_per_output_px": 2.02,
+  "waist": "waist warp 10% of half-width at y=0.64H; side factors R=0.50 L=0.25 (bulge R=-0.118 L=+0.326, bg straight-line score R=0.006 L=0.043); max 18px"
+ },
+ {
+  "slide": 3,
+  "file": "03_IMG_2960.jpg",
+  "source": "IMG_2960.jpg",
+  "source_md5": "4c711d6f82a373b2e6f4dae2c90141b3",
+  "role": "Wind and a sideways smile, hand on her arm, surf behind",
+  "crop_px": [
+   0,
+   480,
+   4000,
+   5000
+  ],
+  "master": "4000x5000",
+  "source_px_per_output_px": 3.7,
+  "waist": "waist warp 10% of half-width at y=0.68H; side factors R=0.50 L=0.87 (bulge R=-0.212 L=+0.040, bg straight-line score R=0.005 L=0.003); max 77px"
+ },
+ {
+  "slide": 4,
+  "file": "04_IMG_3154.jpg",
+  "source": "IMG_3154.jpg",
+  "source_md5": "3ff0fc6150c89d3a54c81f868ab87efc",
+  "role": "Arms wide open at the water line",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "master": "4000x5000",
+  "source_px_per_output_px": 3.7,
+  "waist": "waist warp 10% of half-width at y=0.62H; side factors R=0.50 L=0.50 (bulge R=-0.813 L=-1.042, bg straight-line score R=0.006 L=0.006); max 19px"
+ },
+ {
+  "slide": 5,
+  "file": "05_IMG_2902.jpg",
+  "source": "IMG_2902.jpg",
+  "source_md5": "dbcba33f6c900ea01addc46690b6b2b3",
+  "role": "Still life - her sandals on the sand, her soft figure behind",
+  "crop_px": [
+   0,
+   780,
+   4000,
+   5000
+  ],
+  "master": "4000x5000",
+  "source_px_per_output_px": 3.7,
+  "waist": "none (no waist correction for this frame: detail shot or seated back view)"
+ },
+ {
+  "slide": 6,
+  "file": "06_IMG_2956.jpg",
+  "source": "IMG_2956.jpg",
+  "source_md5": "0feb568ff74a4f4d65c9ea527d296998",
+  "role": "Closing - sitting on the sand, looking out to sea (back view; one of her own favourites)",
+  "crop_px": [
+   630,
+   0,
+   3198,
+   3998
+  ],
+  "master": "3198x3998",
+  "source_px_per_output_px": 2.96,
+  "waist": "none (no waist correction for this frame: detail shot or seated back view)"
+ }
+]

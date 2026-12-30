@@ -1,0 +1,132 @@
+[
+ {
+  "slide": 1,
+  "file": "01_08120.jpg",
+  "source": "DSC08120.jpg",
+  "role": "Hero - flower in her hair, leaning on the palm, warm smile",
+  "crop_px": [
+   0,
+   630,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 2,
+  "file": "02_07913.jpg",
+  "source": "DSC07913.jpg",
+  "role": "Establishing - walking down the middle of the tree-lined street",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 3,
+  "file": "03_07965.jpg",
+  "source": "DSC07965.jpg",
+  "role": "Frangipani branch against the yellow wall",
+  "crop_px": [
+   0,
+   965,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 4,
+  "file": "04_07897.jpg",
+  "source": "DSC07897.jpg",
+  "role": "The old wooden door no. 16",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 5,
+  "file": "05_07979.jpg",
+  "source": "DSC07979.jpg",
+  "role": "Close - framed through the leaves, bokeh street behind",
+  "crop_px": [
+   0,
+   0,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 6,
+  "file": "06_08114.jpg",
+  "source": "DSC08114.jpg",
+  "role": "The yellow colonial wall and potted palms - full length",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 7,
+  "file": "07_08223.jpg",
+  "source": "DSC08223.jpg",
+  "role": "Behind the camera - she shoots back",
+  "crop_px": [
+   0,
+   8,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 8,
+  "file": "08_07952.jpg",
+  "source": "DSC07952.jpg",
+  "role": "Beside the stone Buddha in the garden",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 9,
+  "file": "09_08013.jpg",
+  "source": "DSC08013.jpg",
+  "role": "On the staircase railing, flower in her hair",
+  "crop_px": [
+   0,
+   1322,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ },
+ {
+  "slide": 10,
+  "file": "10_08227.jpg",
+  "source": "DSC08227.jpg",
+  "role": "Closing - camera in hand at the carved doorway",
+  "crop_px": [
+   0,
+   935,
+   5304,
+   6630
+  ],
+  "source_px_per_output_px": 4.91
+ }
+]

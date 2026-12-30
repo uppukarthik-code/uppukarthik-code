@@ -1,0 +1,92 @@
+[
+ {
+  "slide": 1,
+  "file": "01_369A1108.jpg",
+  "source": "set2/jpeg/369A1108.JPG",
+  "source_md5": "e556c9fe58b5d32d354de61a00dd1035",
+  "look": "learned photographer grade x0.75",
+  "role": "Hero - big smile in the golden light, boats behind",
+  "crop_px": [
+   0,
+   0,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 2,
+  "file": "02_369A1134.jpg",
+  "source": "set2/jpeg/369A1134.JPG",
+  "source_md5": "11dc7fdfda14db4205568090aa172a1b",
+  "look": "learned photographer grade x0.75",
+  "role": "Wind in her hair, full of excitement",
+  "crop_px": [
+   0,
+   0,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56
+ },
+ {
+  "slide": 3,
+  "file": "03_369A1158.jpg",
+  "source": "set2/jpeg/369A1158.JPG",
+  "source_md5": "57ddbbe126aedab1127d3629a6f5b619",
+  "look": "learned photographer grade x0.75",
+  "role": "With Ramya on the green dunes, arms out",
+  "crop_px": [
+   461,
+   346,
+   3072,
+   3840
+  ],
+  "source_px_per_output_px": 2.84
+ },
+ {
+  "slide": 4,
+  "file": "04_IMG_3357.jpg",
+  "source": "set2/jpeg/IMG_3357.JPG",
+  "source_md5": "7e025e288983d0ce6c2717801c8f198b",
+  "look": "learned photographer grade x1.0",
+  "role": "Running into the waves hand in hand with Vaishnavi",
+  "crop_px": [
+   0,
+   900,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 5,
+  "file": "05_IMG_3558.jpg",
+  "source": "set2/jpeg/IMG_3558.JPG",
+  "source_md5": "a2526f9c818aec5baa61c02ed5ecf0e8",
+  "look": "learned photographer grade x1.0",
+  "role": "A hug with Ramya at the water line",
+  "crop_px": [
+   400,
+   1920,
+   3200,
+   4000
+  ],
+  "source_px_per_output_px": 2.96
+ },
+ {
+  "slide": 6,
+  "file": "06_IMG_3762.jpg",
+  "source": "set2/jpeg/IMG_3762.JPG",
+  "source_md5": "7a3716eb58ff7db8286af109cd95cc2d",
+  "look": "learned photographer grade x1.0",
+  "role": "Closing - swinging between Vaishnavi and the man",
+  "crop_px": [
+   400,
+   1920,
+   3200,
+   4000
+  ],
+  "source_px_per_output_px": 2.96
+ }
+]

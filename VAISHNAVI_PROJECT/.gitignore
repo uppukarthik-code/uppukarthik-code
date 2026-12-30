@@ -1,0 +1,7 @@
+# heavy / regenerable working files — source photos live outside the repo
+ANALYSIS/thumbs_raw/
+ANALYSIS/detections.json
+ANALYSIS/canon_autorotate.json
+*.pt
+ANALYSIS/faces/
+ANALYSIS/reelframes/

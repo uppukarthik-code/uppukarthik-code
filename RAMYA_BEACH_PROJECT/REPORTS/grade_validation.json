@@ -1,0 +1,66 @@
+{
+ "pairs_used": 107,
+ "train": 82,
+ "test": 25,
+ "test_mean_dE2000_camera_vs_edit": 11.78,
+ "test_mean_dE2000_lut_vs_edit": 4.73,
+ "ramya_heldout": {
+  "IMG_3383.JPG": {
+   "camera": 9.8,
+   "lut": 4.43
+  },
+  "IMG_3384.JPG": {
+   "camera": 13.85,
+   "lut": 6.85
+  },
+  "IMG_3387.JPG": {
+   "camera": 15.59,
+   "lut": 8.56
+  },
+  "IMG_3388.JPG": {
+   "camera": 14.2,
+   "lut": 8.09
+  }
+ },
+ "worst_test": [
+  [
+   "IMG_3197.JPG",
+   9.89
+  ],
+  [
+   "IMG_3387.JPG",
+   8.56
+  ],
+  [
+   "IMG_3388.JPG",
+   8.09
+  ],
+  [
+   "IMG_3260.JPG",
+   6.93
+  ],
+  [
+   "IMG_3384.JPG",
+   6.85
+  ]
+ ],
+ "ramya_leave_one_out_weighted": {
+  "IMG_3383.JPG": {
+   "camera": 9.8,
+   "lut_ramya_weighted": 5.88
+  },
+  "IMG_3384.JPG": {
+   "camera": 13.85,
+   "lut_ramya_weighted": 4.35
+  },
+  "IMG_3387.JPG": {
+   "camera": 15.59,
+   "lut_ramya_weighted": 6.34
+  },
+  "IMG_3388.JPG": {
+   "camera": 14.2,
+   "lut_ramya_weighted": 5.93
+  }
+ },
+ "final_lut": "all 107 aligned pairs + Ramya 4 edits x20 (33^3, trilinear)"
+}

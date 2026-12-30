@@ -1,0 +1,132 @@
+[
+ {
+  "slide": 1,
+  "file": "01_2857.jpg",
+  "source": "IMG_2857.JPG",
+  "role": "Hero - looking back over her shoulder, sandals in hand, surf (one of her favourites)",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 2,
+  "file": "02_2966.jpg",
+  "source": "IMG_2966.JPG",
+  "role": "Wind in her hair - eyes closed, smiling",
+  "crop_px": [
+   230,
+   533,
+   3400,
+   4250
+  ],
+  "source_px_per_output_px": 3.15
+ },
+ {
+  "slide": 3,
+  "file": "03_2834.jpg",
+  "source": "IMG_2834.JPG",
+  "role": "The fishing boats - seated on the hull, direct smile",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 4,
+  "file": "04_2905.jpg",
+  "source": "IMG_2905.JPG",
+  "role": "Detail - her sandals left on the sand, her in the soft background",
+  "crop_px": [
+   0,
+   0,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 5,
+  "file": "05_2866.jpg",
+  "source": "IMG_2866.JPG",
+  "role": "Laughing in the surf (one of her favourites)",
+  "crop_px": [
+   0,
+   935,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 6,
+  "file": "06_3101.jpg",
+  "source": "IMG_3101.JPG",
+  "role": "Hand in her hair - soft smile to camera",
+  "crop_px": [
+   49,
+   1090,
+   3400,
+   4250
+  ],
+  "source_px_per_output_px": 3.15
+ },
+ {
+  "slide": 7,
+  "file": "07_3154.jpg",
+  "source": "IMG_3154.JPG",
+  "role": "Arms open at the water line",
+  "crop_px": [
+   0,
+   1000,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 8,
+  "file": "08_2956.jpg",
+  "source": "IMG_2956.JPG",
+  "role": "Seated on the sand, looking out to sea (one of her favourites)",
+  "crop_px": [
+   780,
+   0,
+   3200,
+   4000
+  ],
+  "source_px_per_output_px": 2.96
+ },
+ {
+  "slide": 9,
+  "file": "09_3265.jpg",
+  "source": "IMG_3265.JPG",
+  "role": "Close - wind-blown curls, big smile",
+  "crop_px": [
+   0,
+   482,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ },
+ {
+  "slide": 10,
+  "file": "10_2888.jpg",
+  "source": "IMG_2888.JPG",
+  "role": "Closing - profile to the sea, sandals in hand (one of her favourites)",
+  "crop_px": [
+   0,
+   666,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7
+ }
+]

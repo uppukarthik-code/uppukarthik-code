@@ -1,0 +1,82 @@
+[
+ {
+  "slide": 1,
+  "file": "01_DSC07984.jpg",
+  "source": "DSC07984.jpg",
+  "source_md5": "3c280e00bb80ea274e9467c927907779",
+  "role": "Hero - big laugh, hand in her curls, framed by leaves on the colonial street",
+  "crop_px": [
+   530,
+   1630,
+   4243,
+   5304
+  ],
+  "master": "4243x5304",
+  "source_px_per_output_px": 3.93,
+  "waist": "waist warp 10% of half-width at y=0.71H; side factors R=0.80 L=0.50 (bulge R=+0.030 L=-0.343, bg straight-line score R=0.008 L=0.006); max 75px"
+ },
+ {
+  "slide": 2,
+  "file": "02_DSC07903.jpg",
+  "source": "DSC07903.jpg",
+  "source_md5": "0ab99fb9012ccc8ac31a071c3831de88",
+  "role": "Smiling straight at the camera at the carved wooden door no. 16",
+  "crop_px": [
+   0,
+   795,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "waist warp 10% of half-width at y=0.74H; side factors R=1.00 L=1.00 (bulge R=+0.094 L=+0.062, bg straight-line score R=0.005 L=0.010); max 148px"
+ },
+ {
+  "slide": 3,
+  "file": "03_DSC08222.jpg",
+  "source": "DSC08222.jpg",
+  "source_md5": "4f97f2625f6fc7edd35f0f22decc631f",
+  "role": "Full length at the yellow colonial facade among the plants",
+  "crop_px": [
+   0,
+   1034,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "waist warp 10% of half-width at y=0.62H; side factors R=0.12 L=0.12 (bulge R=-0.234 L=-0.071, bg straight-line score R=0.106 L=0.047); max 5px"
+ },
+ {
+  "slide": 4,
+  "file": "04_DSC07908.jpg",
+  "source": "DSC07908.jpg",
+  "source_md5": "def6d8de4303c510e939c0205ddce91e",
+  "role": "Close-up - profile at the carved door, eyes lowered",
+  "crop_px": [
+   0,
+   0,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "none (close-up, no waist in frame)"
+ },
+ {
+  "slide": 5,
+  "file": "05_DSC07901.jpg",
+  "source": "DSC07901.jpg",
+  "source_md5": "6284458bd46bcca19c3034b0753eff30",
+  "role": "Closing - eyes closed, soft smile at the carved door",
+  "crop_px": [
+   0,
+   795,
+   5304,
+   6630
+  ],
+  "master": "5304x6630",
+  "source_px_per_output_px": 4.91,
+  "waist": "waist warp 10% of half-width at y=0.67H; side factors R=0.94 L=0.84 (bulge R=+0.051 L=+0.037, bg straight-line score R=0.004 L=0.011); max 140px"
+ }
+]

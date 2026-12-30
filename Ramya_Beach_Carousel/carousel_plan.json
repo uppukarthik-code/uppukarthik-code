@@ -1,0 +1,98 @@
+[
+ {
+  "slide": 1,
+  "file": "01_369A1205.jpg",
+  "source": "set2/jpeg/369A1205.JPG",
+  "source_md5": "feccc904ce67c19131d86eba946f619e",
+  "look": "learned photographer grade x0.75",
+  "role": "Hero - windswept at the sea, soft smile, three-quarter angle",
+  "crop_px": [
+   768,
+   1152,
+   3072,
+   3840
+  ],
+  "source_px_per_output_px": 2.84,
+  "waist": "waist warp 10% of half-width at y=0.82H; side factors R=0.50 L=0.88 (bulge R=-0.299 L=+0.042, bg straight-line score R=0.017 L=0.006); max 96px"
+ },
+ {
+  "slide": 2,
+  "file": "02_369A1065.jpg",
+  "source": "set2/jpeg/369A1065.JPG",
+  "source_md5": "91c9c25500e03390493d6f014b547b1e",
+  "look": "learned photographer grade x0.75",
+  "role": "Golden-hour portrait, chin on her hand",
+  "crop_px": [
+   230,
+   1354,
+   2880,
+   3600
+  ],
+  "source_px_per_output_px": 2.67,
+  "waist": "none (portrait/close-up: waist not in frame or hidden by the baby)"
+ },
+ {
+  "slide": 3,
+  "file": "03_369A1097.jpg",
+  "source": "set2/jpeg/369A1097.JPG",
+  "source_md5": "58ee52bde05f6b1c3f677c109eefe21f",
+  "look": "learned photographer grade x0.75",
+  "role": "Close smile at the wooden catamaran",
+  "crop_px": [
+   461,
+   173,
+   3072,
+   3840
+  ],
+  "source_px_per_output_px": 2.84,
+  "waist": "none (portrait/close-up: waist not in frame or hidden by the baby)"
+ },
+ {
+  "slide": 4,
+  "file": "04_369A1114.jpg",
+  "source": "set2/jpeg/369A1114.JPG",
+  "source_md5": "3ab51fb33d2c87f3319400b2dd93cea3",
+  "look": "learned photographer grade x0.75",
+  "role": "Close with the baby, the sea behind",
+  "crop_px": [
+   0,
+   960,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56,
+  "waist": "none (portrait/close-up: waist not in frame or hidden by the baby)"
+ },
+ {
+  "slide": 5,
+  "file": "05_IMG_3517.jpg",
+  "source": "set2/jpeg/IMG_3517.JPG",
+  "source_md5": "20737aa4641bca7a7327f434390a8fa7",
+  "look": "learned photographer grade x1.0",
+  "role": "Close-up - looking down at the lace, smiling",
+  "crop_px": [
+   0,
+   0,
+   4000,
+   5000
+  ],
+  "source_px_per_output_px": 3.7,
+  "waist": "none (portrait/close-up: waist not in frame or hidden by the baby)"
+ },
+ {
+  "slide": 6,
+  "file": "06_369A1087.jpg",
+  "source": "set2/jpeg/369A1087.JPG",
+  "source_md5": "8896d5c2e24a197501e1b50d2d15c410",
+  "look": "learned photographer grade x0.75",
+  "role": "Closing - arms out at the water line",
+  "crop_px": [
+   0,
+   960,
+   3840,
+   4800
+  ],
+  "source_px_per_output_px": 3.56,
+  "waist": "waist warp 10% of half-width at y=0.63H; side factors R=1.00 L=0.79 (bulge R=+0.812 L=+0.028, bg straight-line score R=0.005 L=0.004); max 94px"
+ }
+]

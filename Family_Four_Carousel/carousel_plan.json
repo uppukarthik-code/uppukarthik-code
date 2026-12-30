@@ -1,0 +1,47 @@
+[
+ {
+  "slide": 1,
+  "file": "01_IMG_3731.jpg",
+  "source": "set2/jpeg/IMG_3731.JPG",
+  "source_md5": "92d098f52661b39dae67ff915bea1dac",
+  "look": "learned photographer grade x1.0",
+  "role": "Hero - everyone facing the camera, laughing",
+  "crop_px": [
+   1140,
+   280,
+   2880,
+   3600
+  ],
+  "source_px_per_output_px": 2.67
+ },
+ {
+  "slide": 2,
+  "file": "02_IMG_3735.jpg",
+  "source": "set2/jpeg/IMG_3735.JPG",
+  "source_md5": "5d8079501c15ec8fb5d67cda3c519fe4",
+  "look": "learned photographer grade x1.0",
+  "role": "Windswept and smiling, the waves behind",
+  "crop_px": [
+   800,
+   1980,
+   2800,
+   3500
+  ],
+  "source_px_per_output_px": 2.59
+ },
+ {
+  "slide": 3,
+  "file": "03_IMG_3727.jpg",
+  "source": "set2/jpeg/IMG_3727.JPG",
+  "source_md5": "b6f789bd3e7cc8a3974f72e67d13e336",
+  "look": "learned photographer grade x1.0",
+  "role": "Closing - walking into the sea together, hand in hand",
+  "crop_px": [
+   440,
+   1500,
+   3440,
+   4300
+  ],
+  "source_px_per_output_px": 3.19
+ }
+]
